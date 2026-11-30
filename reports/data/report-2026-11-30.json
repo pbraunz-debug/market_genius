@@ -70,9 +70,18 @@
     }
   },
   "sentiment_changes": [
+    "El-Erian: 24m -2 -> -1",
+    "Burry: 12m -4 -> -2; 24m -4 -> -3; 36m -3 -> -2; conviction 4.5 -> 3.5",
     "Fed: held 3.75-4.00% since 10-28; October minutes (11-18) show nearly all officials expect a 25bp December hike, two floated 50bp; Waller (11-18) says the Fed may need to 'shock people' with 50bp, Williams pushes back; Paulson open to back-to-back hikes. CME/Kalshi ~90-95% on 25bp at the 12-09 FOMC even as equities fell into correction -> held 3.75-4.00% since 10-28; CME FedWatch 97.4% and Polymarket 94.5% on a 25bp hike at the Dec 8-9 FOMC (11-27); 2y yield up 8bp to 4.69% on Friday"
   ],
-  "new_statements": [],
+  "new_statements": [
+    "Yardeni",
+    "Wood",
+    "Lee",
+    "Siegel",
+    "Slok",
+    "Krugman"
+  ],
   "top_signal": null,
   "sentiment_snapshot": {
     "as_of": "2026-11-30",
@@ -96,11 +105,11 @@
         "s36": 4,
         "conviction": 3.5,
         "school": "strategist",
-        "note": "Held: cut 2026 year-end target to 7,500 from 7,900 (second cut in ~2 months) but still ~+8.5% from 6,910; keeps 2027 8,500-9,000, no recession - a correction, not a bear market",
-        "last_statement": "2026-11-22",
+        "note": "Held: 11-20 was probably the interim low of a correction, not a bear market; expects choppy trade and no V-shaped recovery by YE; AI trade 'limping'; wants a 50bp December hike. 7,500 target unchanged",
+        "last_statement": "2026-11-25",
         "changed_this_week": true,
-        "statement_summary": "Cut 2026 S&P target to 7,500, calls the slide a bull-market correction with no recession",
-        "statement_url": "https://journalarta.com/en/2026/11/22/sp-500-yardeni-cuts-year-end-target-correction/",
+        "statement_summary": "Last Friday likely the interim low; no V-shaped recovery by year-end; Fed should hike 50bp",
+        "statement_url": "https://longbridge.com/en/news/306870152",
         "gap": false
       },
       {
@@ -110,11 +119,11 @@
         "s36": 5,
         "conviction": 5.0,
         "school": "strategist",
-        "note": "Held: ARK bought NVDA 11-09 then sold ~$85M NVDA 11-17 into SpaceX, XYZ, CRCL, COIN - rotation within innovation, not into cash; mild caution on NVDA specifically",
-        "last_statement": "2026-11-17",
+        "note": "Held: ARK keeps rotating within innovation - 11-24 bought 751,710 Anthropic shares below IPO price plus CRSP/BEAM/GOOG/Kodiak; sold ARKB, crypto staking ETFs, META, NFLX, PLTR; sold ~$17M NVDA 11-20. Reshuffling, not de-risking",
+        "last_statement": "2026-11-24",
         "changed_this_week": true,
-        "statement_summary": "ARK sold ~$84.8M Nvidia ahead of earnings, bought SpaceX, Block, Circle, Coinbase",
-        "statement_url": "https://www.theblock.co/news/business/2026-11-17-ark-invest-buys-crypto-stocks-sells-nvidia-442080",
+        "statement_summary": "ARK buys Anthropic, CRSP, BEAM, GOOG; sells ARKB, META, NFLX, PLTR",
+        "statement_url": "https://www.moomoo.com/community/feed/cathie-wood-s-investment-moves-on-november-24-she-increased-117675970199558",
         "gap": false
       },
       {
@@ -124,11 +133,11 @@
         "s36": 3,
         "conviction": 5.0,
         "school": "strategist",
-        "note": "Held: 'buy the dip in NVDA' after the executive resignation; tech-bottom call stands, though his 8,200-8,400 year-end target (11-04) now needs a ~20% rally from 6,910",
-        "last_statement": "2026-11-12",
+        "note": "Held: 11-24 FlashInsight - 2026 rhymes with 2018 (Fed tightening, midterms, ~10% drawdown) but AI pressure is a passing 'supply shock'; less downside into YE, positive 1/3/6m risk/reward; concedes 'a lot of technical damage' and did not restate the 8,200-8,400 target",
+        "last_statement": "2026-11-24",
         "changed_this_week": true,
-        "statement_summary": "Told investors to buy the NVDA dip; Nvidia still the world's most important company",
-        "statement_url": "https://seekingalpha.com/news/4671643-buy-the-dip-in-nvda-fundstrats-tom-lee-states",
+        "statement_summary": "2026 rhymes with 2018; positive risk/reward at 1/3/6 months despite technical damage",
+        "statement_url": "https://fundstratdirect.com/market-intelligence/fsi-snapshot/2026/11/29/stocks-see-wild-turkey-week-as-huang-returns-to-nvidia/",
         "gap": false
       },
       {
@@ -138,11 +147,11 @@
         "s36": 3,
         "conviction": 3.5,
         "school": "strategist",
-        "note": "Held: 11-10 'don't sweat the tech selloff' predates most of the 8.6% weekly drop; nothing since the correction deepened",
-        "last_statement": "2026-11-10",
+        "note": "Held: expected a 'snapback' after the rout on CNBC 11-23 - and got one (+5.6% week). Headline-level source only",
+        "last_statement": "2026-11-23",
         "changed_this_week": true,
-        "statement_summary": "Called the tech selloff healthy, citing job gains and possible oil/tariff relief",
-        "statement_url": "https://thinkadvisor.com/2026/11/10/siegel-calls-tech-selloff-healthy/",
+        "statement_summary": "Expect a snapback following last week's market rout",
+        "statement_url": "https://money.whatfinger.com/2026/11/23/expect-a-snapback-following-last-weeks-market-rout-says-whartons-jeremy-siegel/",
         "gap": false
       },
       {
@@ -194,26 +203,26 @@
         "s36": 0,
         "conviction": 3.0,
         "school": "policy",
-        "note": "CUT 12m 0->-1: IG yields ~6% vs S&P forward earnings yield ~4.5%, a gap last seen in the early 2000s - 'the case for equity risk is weaker' (Apollo is a credit house, partly talking its book)",
-        "last_statement": "2026-11-20",
+        "note": "Held: Daily Sparks stay cautious - 'Global Equities Is a US Tech Bet' (concentration) and 'The Distress in Software Is About To Get Worse' (11-24); summary from titles only, pages not fetched",
+        "last_statement": "2026-11-23",
         "changed_this_week": true,
-        "statement_summary": "Daily Spark 'Higher for Longer Makes High-Quality Credit More Attractive'",
-        "statement_url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/higher-for-longer-makes-high-quality-credit-more-attractive",
+        "statement_summary": "Daily Spark: global equity exposure is effectively a US tech bet",
+        "statement_url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark/global-equities-is-a-us-tech-bet",
         "gap": false
       },
       {
         "name": "El-Erian",
         "s12": -1,
-        "s24": -2,
+        "s24": -1,
         "s36": 1,
         "conviction": 4.0,
         "school": "policy",
-        "note": "Held: selloff technically driven (forced selling, IPO supply, tech debt issuance, hawkish Fed) but could spill into capex, confidence and profits; Treasuries gave little protection (secondary paraphrase)",
-        "last_statement": "2026-11-23",
+        "note": "RAISED 24m -2->-1, GAP (mild): had 'completely lightened up on tech' before the selloff, now 'scaling in' very slowly while warning of forced selling, margin calls and widening tech CDS; calls the Dec 9 move a 'dovish hike'. Buying while warning",
+        "last_statement": "2026-11-25",
         "changed_this_week": true,
-        "statement_summary": "Warns Wall Street turmoil could go beyond a normal correction and hit the real economy",
-        "statement_url": "https://see.news/mohamed-el-erian-warns-wall-street-turmoil-could-spill-over-into-us-economy",
-        "gap": false
+        "statement_summary": "Buying the tech dip 'very slowly'; Nvidia's 31% one-day rebound excessive, 'too big to wobble'",
+        "statement_url": "https://stocktwits.com/news-articles/markets/equity/mohamed-el-erian-is-buying-the-tech-dip-very-slowly-says-nvidia-is-too-big-to-wobble/cNbHNilR9mp",
+        "gap": true
       },
       {
         "name": "Gross",
@@ -289,11 +298,11 @@
         "s36": -1,
         "conviction": 3.5,
         "school": "policy",
-        "note": "CUT 12m -2->-3: AI bubble deflating in dotcom-style stages ('first drop, pause, bigger plunge'); cites the Buffett indicator above its dotcom peak (rhetoric only, no positions)",
-        "last_statement": "2026-11-23",
+        "note": "Held: 'The Big Splat' - post-Huang-reinstatement rally a 'one-day dead cat bounce', AI-bubble deflation resumed. Predates the Thanksgiving-week rally; rhetoric only, no positions",
+        "last_statement": "2026-11-25",
         "changed_this_week": true,
-        "statement_summary": "'Pop! Goes the Bubble': AI leaders could be 'future WorldComs'",
-        "statement_url": "https://paulkrugman.substack.com/p/pop-goes-the-bubble",
+        "statement_summary": "Tech rally after Huang's reinstatement was a dead cat bounce; AI deflation resumes",
+        "statement_url": "https://paulkrugman.substack.com/p/the-big-splat",
         "gap": false
       },
       {
@@ -339,21 +348,62 @@
       },
       {
         "name": "Burry",
-        "s12": -4,
-        "s24": -4,
-        "s36": -3,
-        "conviction": 4.5,
+        "s12": -2,
+        "s24": -3,
+        "s36": -2,
+        "conviction": 3.5,
         "school": "value",
-        "note": "Held scores, conviction 5->4.5: took profits on half his NVDA and SMH puts 11-20 and added to MELI, but kept all the Apr-2027 NDX puts - tactical de-risking, core short intact (mild softening, not a full gap)",
-        "last_statement": "2026-11-20",
+        "note": "RAISED 12m -4->-2, 24m -4->-3, 36m -3->-2, conviction 4.5->3.5, GAP: closed remaining NDX puts two weeks after doubling them, cut NVDA puts ~75%, bought far-OTM NVDA calls, added JD/Tencent/BYD - book 'more long, and less short, than it has been in some time' (~25% cash, only PLTR and MET puts left). Says it is temporary and he'd short NVDA again near $200, so moved partway toward the positioning, not all the way. Self-disclosed Substack, reported secondhand, no 13F",
+        "last_statement": "2026-11-25",
         "changed_this_week": true,
-        "statement_summary": "Trading Post 'Turn! Turn! Turn!': half of NVDA/SMH puts closed for gains, NDX puts kept",
-        "statement_url": "https://www.tradingview.com/news/invezz:5c90f3f10094b:0-michael-burry-takes-profits-on-nvidia-puts-as-chip-stocks-extend-sell-off/",
-        "gap": false
+        "statement_summary": "Closed last NDX puts; portfolio now mostly long apart from PLTR/MET puts and ~25% cash; still hunting shorts",
+        "statement_url": "https://leprivatebanker.com/2026/11/25/michael-burry-sells-his-last-nasdaq-100-puts-two-weeks-after-doubling-them-and-says-his-portfolio-is-now-mostly-long/",
+        "gap": true
       }
     ]
   },
-  "reading_list": [],
+  "reading_list": [
+    {
+      "title": "Minutes of the FOMC, October 27-28, 2026",
+      "url": "https://federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
+      "source": "Federal Reserve Board",
+      "date": "2026-11-18",
+      "primary": true,
+      "why": "Almost all participants see further hikes as likely; staff name elevated valuations and hedge-fund leverage as top vulnerabilities and flag wider HY spreads on data-center financing - backs the 377bp HY tile and the ~97% December-hike pricing"
+    },
+    {
+      "title": "NVIDIA Q3 FY2027 results (Form 8-K)",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm",
+      "source": "NVIDIA / SEC EDGAR",
+      "date": "2026-11-17",
+      "primary": true,
+      "why": "Revenue $115.8B (+103% y/y), Q4 guide ~$130B: AI earnings still compounding, the counter to Burry and Krugman and a direct input to the CAPE denominator over time"
+    },
+    {
+      "title": "Burry: closes NDX puts, portfolio now mostly long",
+      "url": "https://leprivatebanker.com/2026/11/25/michael-burry-sells-his-last-nasdaq-100-puts-two-weeks-after-doubling-them-and-says-his-portfolio-is-now-mostly-long/",
+      "source": "Le Private Banker (on Cassandra Unchained)",
+      "date": "2026-11-25",
+      "primary": false,
+      "why": "The roster's most bearish voice flipped his book toward long within two weeks - the rhetoric-vs-positioning gap behind this week's Burry move"
+    },
+    {
+      "title": "Druckenmiller sold 94% of TSMC and all of Alphabet in Q3 (Duquesne 13F)",
+      "url": "https://www.fool.com/investing/2026/11/25/billionaire-stanley-druckenmiller-sold-94-of-his-tsmc-and-all-of-his-alphabet-here-s-the-brilliant-stock-he-added/",
+      "source": "Motley Fool on Duquesne Q3 13F",
+      "date": "2026-11-25",
+      "primary": false,
+      "why": "Druckenmiller's positions match his 'no net stock positions' talk - keeps his 0/0/0 on revealed preference"
+    },
+    {
+      "title": "Druckenmiller: no long or short stock positions (TomorrowX)",
+      "url": "https://www.tokenpost.com/news/investing/60027",
+      "source": "TokenPost",
+      "date": "2026-11-17",
+      "primary": false,
+      "why": "Cites widening credit spreads, an advance-decline line that peaked 14 Aug and a tightening Fed - the HY spread and momentum/breadth story in one interview"
+    }
+  ],
   "gaps": [
     "FRED_API_KEY not set: FRED series served from cache or routine fallbacks.",
     "CPI extrapolated from 2023-09-01 to 2026-09-01 at the routine-supplied 3.7%/yr run-rate; real values are approximate."
