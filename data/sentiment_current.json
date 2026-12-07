@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-07",
   "note": "Baseline roster as developed in conversation. Week 1 diffs against this file. scripts/build_report.py copies it to data/sentiment_current.json on first run and updates that file thereafter; this baseline is never overwritten.",
   "excluded_by_request": [
     "Ackman",
@@ -8,9 +8,9 @@
   ],
   "fed": {
     "name": "Fed / Warsh",
-    "stance": "held 3.75-4.00% since 10-28; CME FedWatch 97.4% and Polymarket 94.5% on a 25bp hike at the Dec 8-9 FOMC (11-27); 2y yield up 8bp to 4.69% on Friday",
-    "read": "policy headwind, tightening into a bounce - no Fed put in sight",
-    "as_of": "2026-11-27"
+    "stance": "held 3.75-4.00% since 10-28; FOMC meets Dec 8-9 with a 25bp hike heavily priced going into the week; 2y fell 7bp to 4.79% on weak November payrolls 12-04",
+    "read": "policy headwind, tightening into softening labour data",
+    "as_of": "2026-12-04"
   },
   "roster": [
     {

@@ -1,204 +1,50 @@
 {
-  "research_date": "2026-11-30",
+  "research_date": "2026-12-07",
   "spx_current": {
-    "level": 7297.49,
-    "date": "2026-11-27",
-    "source": "S&P 500 close 2026-11-27 (half-day session), +1.60% on the day, +5.6% on the week vs 6,910.39 in the 2026-11-23 report - best week since April 2025, though November still down (Capp Notes closing look; Motley Fool and portfolio-terminal agree on 7,297.49)",
-    "url": "https://cappnotes.substack.com/p/closing-look-friday-november-27-2026"
+    "level": 7297.07,
+    "date": "2026-12-04",
+    "source": "S&P 500 close 2026-12-04, -1.47% on the day (AI/semis sell-off, Nvidia -7.8%, weak November payrolls); essentially flat on the week vs 7,297.49 in the 2026-11-30 report (portfolio-terminal; BBN Times agrees)",
+    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
   },
   "cape_web": {
-    "value": 39.4,
-    "source": "thetrading.tools Shiller CAPE 39.4x, November 2026 monthly (provisional, refreshed 2026-11-27). SOURCE CHANGE: multpl.com (last report's 36.44 daily at 11-20) was unreachable this run; thetrading.tools is a monthly-average series, so part of the 36.4 -> 39.4 jump is methodology, not market. chartrow.com shows 37.3",
+    "value": 38.3,
+    "source": "thetrading.tools Shiller CAPE 38.3x, December 2026 (same monthly-average source as last report's 39.4). Alternatives: gurufocus 37.77 (Dec 2026)",
     "url": "https://www.thetrading.tools/shiller-cape",
-    "as_of": "2026-11-27"
+    "as_of": "2026-12-04"
   },
   "buffett_indicator": {
     "value": 228,
-    "source": "thetrading.tools market-close estimate 228% at 2026-11-27 (official Q2-2026 238%; 275% incl. fund shares). SOURCE CHANGE: gurufocus (last report's 221.7%) could not be read this run; gurufocus valuation page still shows a stale July figure of 234.3%. Score is 5.0 on any of these",
-    "url": "https://www.thetrading.tools/buffett-indicator",
-    "as_of": "2026-11-27"
+    "source": "thetrading.tools market-close estimate 228% at 2026-12-04, ex-fund-shares basis (official Q2-2026 238%; 287% incl. fund shares). Same source family as last report. Alternative: gurufocus 223.8% (Dec 2026)",
+    "url": "https://www.thetrading.tools/manuals/buffett-indicator",
+    "as_of": "2026-12-04"
   },
   "fiscal": {
     "deficit_pct_gdp": 6.1,
     "debt_to_gdp": 122.6,
-    "source": "Treasury final FY2026 statement (2026-10-16): deficit $1.99tn, ~6.1% of GDP - still the latest full-year figure. Gross debt/GDP 122.6% is the Q1-2026 GFDEGDQ188S print (stale); total public debt $40.771tn at 11-27 per Treasury via FactIQ",
-    "url": "https://www.americanactionforum.org/insight/u-s-treasury-fy-2026-deficit-totaled-2-trillion/",
+    "source": "Treasury final FY2026 statement (2026-10-16): deficit $1.99tn, ~6.1% of GDP - still the latest full-year figure; FY2027 opened with a $404bn October deficit (CRFB). Gross debt/GDP 122.6% is the stale Q1-2026 GFDEGDQ188S print",
+    "url": "https://www.crfb.org/press-releases/treasury-confirms-404-billion-deficit-first-month-fiscal-year-2027",
     "as_of": "2026-10-16"
   },
   "cpi_fallback": {
     "annual_rate_pct": 3.7,
-    "source": "No new CPI print since 11-10 (October CPI +0.4% m/m, no y/y published); September's 3.7% y/y remains the latest official annual rate. November CPI due mid-December",
-    "url": "https://www.bls.gov/news.release/archives/cpi_11102026.htm",
+    "source": "No new CPI print; September's 3.7% y/y remains the latest official annual rate. November CPI due 2026-12-10",
+    "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
     "as_of": "2026-11-10"
   },
   "fred_fallback": {
-    "DGS10": 4.94,
-    "T10Y2Y": 0.25,
-    "BAMLH0A0HYM2": 377,
-    "source": "FRED_API_KEY absent this run. DGS10 4.94% and 2y 4.69% at the 2026-11-27 close (Treasury par yields via FactIQ; Capp Notes agrees) -> T10Y2Y +0.25 vs +0.29. HY OAS 3.77% = 377bps at 2026-11-26 (equibles FRED mirror; no 11-27 print yet) - a 25bp WIDENING vs 352 in the last report, which used the 11-19 print; the 11-20 print was already 376. Spreads held wide even as equities rallied 5.6% on the week",
-    "as_of": "2026-11-27"
+    "DGS10": 5.01,
+    "T10Y2Y": 0.22,
+    "BAMLH0A0HYM2": 348,
+    "source": "FRED_API_KEY absent this run. DGS10 5.01% and 2y 4.79% at the 2026-12-04 close (Treasury yields via FactIQ, both -7bp on the day after weak payrolls) -> T10Y2Y +0.22 vs +0.25. HY OAS 3.48% = 348bps at 2026-12-03 (equibles FRED mirror; no 12-04 print yet) - a 29bp TIGHTENING vs 377 in the last report",
+    "as_of": "2026-12-04"
   },
   "curve_post_inversion": true,
   "_curve_note": "2s10s un-inverted 2024-09-05, inside the trailing 36 months until Sept 2027, so the FRAMEWORK 1.7 post-inversion asterisk applies.",
   "fed": {
-    "stance": "held 3.75-4.00% since 10-28; CME FedWatch 97.4% and Polymarket 94.5% on a 25bp hike at the Dec 8-9 FOMC (11-27); 2y yield up 8bp to 4.69% on Friday",
-    "read": "policy headwind, tightening into a bounce - no Fed put in sight",
-    "as_of": "2026-11-27"
+    "stance": "held 3.75-4.00% since 10-28; FOMC meets Dec 8-9 with a 25bp hike heavily priced going into the week; 2y fell 7bp to 4.79% on weak November payrolls 12-04",
+    "read": "policy headwind, tightening into softening labour data",
+    "as_of": "2026-12-04"
   },
-  "sentiment_updates": [
-    {
-      "name": "Yardeni",
-      "s12": 2,
-      "s24": 3,
-      "s36": 4,
-      "conviction": 3.5,
-      "note": "Held: 11-20 was probably the interim low of a correction, not a bear market; expects choppy trade and no V-shaped recovery by YE; AI trade 'limping'; wants a 50bp December hike. 7,500 target unchanged",
-      "gap": false,
-      "statement": {
-        "date": "2026-11-25",
-        "summary": "Last Friday likely the interim low; no V-shaped recovery by year-end; Fed should hike 50bp",
-        "url": "https://longbridge.com/en/news/306870152"
-      }
-    },
-    {
-      "name": "Wood",
-      "s12": 4,
-      "s24": 4,
-      "s36": 5,
-      "conviction": 5,
-      "note": "Held: ARK keeps rotating within innovation - 11-24 bought 751,710 Anthropic shares below IPO price plus CRSP/BEAM/GOOG/Kodiak; sold ARKB, crypto staking ETFs, META, NFLX, PLTR; sold ~$17M NVDA 11-20. Reshuffling, not de-risking",
-      "gap": false,
-      "statement": {
-        "date": "2026-11-24",
-        "summary": "ARK buys Anthropic, CRSP, BEAM, GOOG; sells ARKB, META, NFLX, PLTR",
-        "url": "https://www.moomoo.com/community/feed/cathie-wood-s-investment-moves-on-november-24-she-increased-117675970199558"
-      }
-    },
-    {
-      "name": "Lee",
-      "s12": 4,
-      "s24": 3,
-      "s36": 3,
-      "conviction": 5,
-      "note": "Held: 11-24 FlashInsight - 2026 rhymes with 2018 (Fed tightening, midterms, ~10% drawdown) but AI pressure is a passing 'supply shock'; less downside into YE, positive 1/3/6m risk/reward; concedes 'a lot of technical damage' and did not restate the 8,200-8,400 target",
-      "gap": false,
-      "statement": {
-        "date": "2026-11-24",
-        "summary": "2026 rhymes with 2018; positive risk/reward at 1/3/6 months despite technical damage",
-        "url": "https://fundstratdirect.com/market-intelligence/fsi-snapshot/2026/11/29/stocks-see-wild-turkey-week-as-huang-returns-to-nvidia/"
-      }
-    },
-    {
-      "name": "Siegel",
-      "s12": 2,
-      "s24": 3,
-      "s36": 3,
-      "conviction": 3.5,
-      "note": "Held: expected a 'snapback' after the rout on CNBC 11-23 - and got one (+5.6% week). Headline-level source only",
-      "gap": false,
-      "statement": {
-        "date": "2026-11-23",
-        "summary": "Expect a snapback following last week's market rout",
-        "url": "https://money.whatfinger.com/2026/11/23/expect-a-snapback-following-last-weeks-market-rout-says-whartons-jeremy-siegel/"
-      }
-    },
-    {
-      "name": "El-Erian",
-      "s12": -1,
-      "s24": -1,
-      "s36": 1,
-      "conviction": 4,
-      "note": "RAISED 24m -2->-1, GAP (mild): had 'completely lightened up on tech' before the selloff, now 'scaling in' very slowly while warning of forced selling, margin calls and widening tech CDS; calls the Dec 9 move a 'dovish hike'. Buying while warning",
-      "gap": true,
-      "statement": {
-        "date": "2026-11-25",
-        "summary": "Buying the tech dip 'very slowly'; Nvidia's 31% one-day rebound excessive, 'too big to wobble'",
-        "url": "https://stocktwits.com/news-articles/markets/equity/mohamed-el-erian-is-buying-the-tech-dip-very-slowly-says-nvidia-is-too-big-to-wobble/cNbHNilR9mp"
-      }
-    },
-    {
-      "name": "Slok",
-      "s12": -1,
-      "s24": -1,
-      "s36": 0,
-      "conviction": 3,
-      "note": "Held: Daily Sparks stay cautious - 'Global Equities Is a US Tech Bet' (concentration) and 'The Distress in Software Is About To Get Worse' (11-24); summary from titles only, pages not fetched",
-      "gap": false,
-      "statement": {
-        "date": "2026-11-23",
-        "summary": "Daily Spark: global equity exposure is effectively a US tech bet",
-        "url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark/global-equities-is-a-us-tech-bet"
-      }
-    },
-    {
-      "name": "Krugman",
-      "s12": -3,
-      "s24": -2,
-      "s36": -1,
-      "conviction": 3.5,
-      "note": "Held: 'The Big Splat' - post-Huang-reinstatement rally a 'one-day dead cat bounce', AI-bubble deflation resumed. Predates the Thanksgiving-week rally; rhetoric only, no positions",
-      "gap": false,
-      "statement": {
-        "date": "2026-11-25",
-        "summary": "Tech rally after Huang's reinstatement was a dead cat bounce; AI deflation resumes",
-        "url": "https://paulkrugman.substack.com/p/the-big-splat"
-      }
-    },
-    {
-      "name": "Burry",
-      "s12": -2,
-      "s24": -3,
-      "s36": -2,
-      "conviction": 3.5,
-      "note": "RAISED 12m -4->-2, 24m -4->-3, 36m -3->-2, conviction 4.5->3.5, GAP: closed remaining NDX puts two weeks after doubling them, cut NVDA puts ~75%, bought far-OTM NVDA calls, added JD/Tencent/BYD - book 'more long, and less short, than it has been in some time' (~25% cash, only PLTR and MET puts left). Says it is temporary and he'd short NVDA again near $200, so moved partway toward the positioning, not all the way. Self-disclosed Substack, reported secondhand, no 13F",
-      "gap": true,
-      "statement": {
-        "date": "2026-11-25",
-        "summary": "Closed last NDX puts; portfolio now mostly long apart from PLTR/MET puts and ~25% cash; still hunting shorts",
-        "url": "https://leprivatebanker.com/2026/11/25/michael-burry-sells-his-last-nasdaq-100-puts-two-weeks-after-doubling-them-and-says-his-portfolio-is-now-mostly-long/"
-      }
-    }
-  ],
-  "reading_list": [
-    {
-      "title": "Minutes of the FOMC, October 27-28, 2026",
-      "url": "https://federalreserve.gov/monetarypolicy/fomcminutes20261028.htm",
-      "source": "Federal Reserve Board",
-      "date": "2026-11-18",
-      "primary": true,
-      "why": "Almost all participants see further hikes as likely; staff name elevated valuations and hedge-fund leverage as top vulnerabilities and flag wider HY spreads on data-center financing - backs the 377bp HY tile and the ~97% December-hike pricing"
-    },
-    {
-      "title": "NVIDIA Q3 FY2027 results (Form 8-K)",
-      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm",
-      "source": "NVIDIA / SEC EDGAR",
-      "date": "2026-11-17",
-      "primary": true,
-      "why": "Revenue $115.8B (+103% y/y), Q4 guide ~$130B: AI earnings still compounding, the counter to Burry and Krugman and a direct input to the CAPE denominator over time"
-    },
-    {
-      "title": "Burry: closes NDX puts, portfolio now mostly long",
-      "url": "https://leprivatebanker.com/2026/11/25/michael-burry-sells-his-last-nasdaq-100-puts-two-weeks-after-doubling-them-and-says-his-portfolio-is-now-mostly-long/",
-      "source": "Le Private Banker (on Cassandra Unchained)",
-      "date": "2026-11-25",
-      "primary": false,
-      "why": "The roster's most bearish voice flipped his book toward long within two weeks - the rhetoric-vs-positioning gap behind this week's Burry move"
-    },
-    {
-      "title": "Druckenmiller sold 94% of TSMC and all of Alphabet in Q3 (Duquesne 13F)",
-      "url": "https://www.fool.com/investing/2026/11/25/billionaire-stanley-druckenmiller-sold-94-of-his-tsmc-and-all-of-his-alphabet-here-s-the-brilliant-stock-he-added/",
-      "source": "Motley Fool on Duquesne Q3 13F",
-      "date": "2026-11-25",
-      "primary": false,
-      "why": "Druckenmiller's positions match his 'no net stock positions' talk - keeps his 0/0/0 on revealed preference"
-    },
-    {
-      "title": "Druckenmiller: no long or short stock positions (TomorrowX)",
-      "url": "https://www.tokenpost.com/news/investing/60027",
-      "source": "TokenPost",
-      "date": "2026-11-17",
-      "primary": false,
-      "why": "Cites widening credit spreads, an advance-decline line that peaked 14 Aug and a tightening Fed - the HY spread and momentum/breadth story in one interview"
-    }
-  ]
+  "sentiment_updates": [],
+  "reading_list": []
 }

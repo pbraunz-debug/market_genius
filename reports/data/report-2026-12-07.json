@@ -1,0 +1,365 @@
+{
+  "date": "2026-12-07",
+  "composite": 4.180930348908231,
+  "band": "frothy / hold dry powder",
+  "weight_covered": 1.0,
+  "indicators": {
+    "cape": {
+      "value": 38.3,
+      "score": 4.913291500285226,
+      "display": "38.3",
+      "as_of": "2026-12-04",
+      "stale_weeks": null,
+      "source": "thetrading.tools Shiller CAPE 38.3x, December 2026 (same monthly-average source as last report's 39.4). Alternatives: gurufocus 37.77 (Dec 2026)"
+    },
+    "buffett": {
+      "value": 228,
+      "score": 5.0,
+      "display": "228% of GDP",
+      "as_of": "2026-12-04",
+      "stale_weeks": 0,
+      "source": "thetrading.tools market-close estimate 228% at 2026-12-04, ex-fund-shares basis (official Q2-2026 238%; 287% incl. fund shares). Same source family as last report. Alternative: gurufocus 223.8% (Dec 2026)"
+    },
+    "ecy": {
+      "value": 0.01021038235614426,
+      "score": 3.978961764385574,
+      "display": "+1.02%",
+      "as_of": "2026-12-04",
+      "stale_weeks": null,
+      "source": "derived: FRED DGS10 + Shiller CPI"
+    },
+    "trend": {
+      "value": 1.46897571441986,
+      "score": 4.4101540216771244,
+      "display": "1.47x",
+      "as_of": "2026-12-04",
+      "stale_weeks": null,
+      "source": "Shiller CSV"
+    },
+    "momentum": {
+      "value": 0.021030213386380447,
+      "score": 2.7516129032258068,
+      "display": "+2.1%",
+      "as_of": "2026-12-04",
+      "stale_weeks": null,
+      "source": "Shiller CSV"
+    },
+    "hy_spread": {
+      "value": 348.0,
+      "score": 3.8275109170305677,
+      "display": "348bps",
+      "as_of": "2026-12-04",
+      "stale_weeks": 0,
+      "source": "FRED BAMLH0A0HYM2"
+    },
+    "curve": {
+      "value": 0.22,
+      "score": 3.0,
+      "display": "+0.22 pts",
+      "as_of": "2026-12-04",
+      "stale_weeks": 0,
+      "source": "FRED T10Y2Y"
+    },
+    "fiscal": {
+      "value": 6.1,
+      "score": 4.525,
+      "display": "6.1% of GDP deficit",
+      "as_of": "2026-10-16",
+      "stale_weeks": 0,
+      "source": "Treasury final FY2026 statement (2026-10-16): deficit $1.99tn, ~6.1% of GDP - still the latest full-year figure; FY2027 opened with a $404bn October deficit (CRFB). Gross debt/GDP 122.6% is the stale Q1-2026 GFDEGDQ188S print"
+    }
+  },
+  "sentiment_changes": [
+    "Fed: held 3.75-4.00% since 10-28; CME FedWatch 97.4% and Polymarket 94.5% on a 25bp hike at the Dec 8-9 FOMC (11-27); 2y yield up 8bp to 4.69% on Friday -> held 3.75-4.00% since 10-28; FOMC meets Dec 8-9 with a 25bp hike heavily priced going into the week; 2y fell 7bp to 4.79% on weak November payrolls 12-04"
+  ],
+  "new_statements": [],
+  "top_signal": "TOP-SIGNAL WATCH: 12-month momentum is turning DOWN (score 3.01 -> 2.75, now +2.1%) while valuation stays red (CAPE, Buffett and price-vs-trend average 4.77). FRAMEWORK 1.5 calls that combination the classic top signal. This is the pattern to watch, not the composite, which can sit still while its parts rotate.",
+  "sentiment_snapshot": {
+    "as_of": "2026-12-07",
+    "note": "Baseline roster as developed in conversation. Week 1 diffs against this file. scripts/build_report.py copies it to data/sentiment_current.json on first run and updates that file thereafter; this baseline is never overwritten.",
+    "excluded_by_request": [
+      "Ackman",
+      "Icahn",
+      "activist investors generally"
+    ],
+    "fed": {
+      "name": "Fed / Warsh",
+      "stance": "held 3.75-4.00% since 10-28; FOMC meets Dec 8-9 with a 25bp hike heavily priced going into the week; 2y fell 7bp to 4.79% on weak November payrolls 12-04",
+      "read": "policy headwind, tightening into softening labour data",
+      "as_of": "2026-12-04"
+    },
+    "roster": [
+      {
+        "name": "Yardeni",
+        "s12": 2,
+        "s24": 3,
+        "s36": 4,
+        "conviction": 3.5,
+        "school": "strategist",
+        "note": "Held: 11-20 was probably the interim low of a correction, not a bear market; expects choppy trade and no V-shaped recovery by YE; AI trade 'limping'; wants a 50bp December hike. 7,500 target unchanged",
+        "last_statement": "2026-11-25",
+        "changed_this_week": true,
+        "statement_summary": "Last Friday likely the interim low; no V-shaped recovery by year-end; Fed should hike 50bp",
+        "statement_url": "https://longbridge.com/en/news/306870152",
+        "gap": false
+      },
+      {
+        "name": "Wood",
+        "s12": 4,
+        "s24": 4,
+        "s36": 5,
+        "conviction": 5.0,
+        "school": "strategist",
+        "note": "Held: ARK keeps rotating within innovation - 11-24 bought 751,710 Anthropic shares below IPO price plus CRSP/BEAM/GOOG/Kodiak; sold ARKB, crypto staking ETFs, META, NFLX, PLTR; sold ~$17M NVDA 11-20. Reshuffling, not de-risking",
+        "last_statement": "2026-11-24",
+        "changed_this_week": true,
+        "statement_summary": "ARK buys Anthropic, CRSP, BEAM, GOOG; sells ARKB, META, NFLX, PLTR",
+        "statement_url": "https://www.moomoo.com/community/feed/cathie-wood-s-investment-moves-on-november-24-she-increased-117675970199558",
+        "gap": false
+      },
+      {
+        "name": "Lee",
+        "s12": 4,
+        "s24": 3,
+        "s36": 3,
+        "conviction": 5.0,
+        "school": "strategist",
+        "note": "Held: 11-24 FlashInsight - 2026 rhymes with 2018 (Fed tightening, midterms, ~10% drawdown) but AI pressure is a passing 'supply shock'; less downside into YE, positive 1/3/6m risk/reward; concedes 'a lot of technical damage' and did not restate the 8,200-8,400 target",
+        "last_statement": "2026-11-24",
+        "changed_this_week": true,
+        "statement_summary": "2026 rhymes with 2018; positive risk/reward at 1/3/6 months despite technical damage",
+        "statement_url": "https://fundstratdirect.com/market-intelligence/fsi-snapshot/2026/11/29/stocks-see-wild-turkey-week-as-huang-returns-to-nvidia/",
+        "gap": false
+      },
+      {
+        "name": "Siegel",
+        "s12": 2,
+        "s24": 3,
+        "s36": 3,
+        "conviction": 3.5,
+        "school": "strategist",
+        "note": "Held: expected a 'snapback' after the rout on CNBC 11-23 - and got one (+5.6% week). Headline-level source only",
+        "last_statement": "2026-11-23",
+        "changed_this_week": true,
+        "statement_summary": "Expect a snapback following last week's market rout",
+        "statement_url": "https://money.whatfinger.com/2026/11/23/expect-a-snapback-following-last-weeks-market-rout-says-whartons-jeremy-siegel/",
+        "gap": false
+      },
+      {
+        "name": "Sonders",
+        "s12": 1,
+        "s24": 1,
+        "s36": 0,
+        "conviction": 3.0,
+        "school": "strategist",
+        "note": "Held: index calm masked broad losses underneath; market shifting back to rotation; Schwab flags December and early-2027 hikes as possible",
+        "last_statement": "2026-11-20",
+        "changed_this_week": true,
+        "statement_summary": "CNBC: 'a shift back to a rotational market'; calm had hidden widespread losses",
+        "statement_url": "https://www.cnbc.com/video/2026/11/20/we-are-seeing-a-shift-back-to-a-rotational-market-says-schwabs-liz-ann-sonders.html",
+        "gap": false
+      },
+      {
+        "name": "Druckenmiller",
+        "s12": 0,
+        "s24": 0,
+        "s36": 0,
+        "conviction": 4.0,
+        "school": "macro-trader",
+        "note": "CUT 12m/24m 1->0: flat equities ('taking a break'), short copper, warns of a weak 2H-2027; Q3 13F (11-16) cut US longs $5.21B->$4.47B, TSM -94.5%, exited GOOGL/AMD, closed ~$341M of index calls, added gold miners - positioning matches the talk",
+        "last_statement": "2026-11-17",
+        "changed_this_week": true,
+        "gap": false,
+        "statement_summary": "TomorrowX Summit: neither long nor short stocks, short copper, preserving capital",
+        "statement_url": "https://www.coindesk.com/business/2026/11/17/druckenmiller-says-he-is-short-copper-warns-of-economic-weakness-in-2027"
+      },
+      {
+        "name": "Roubini",
+        "s12": 2,
+        "s24": 2,
+        "s36": 2,
+        "conviction": 3.0,
+        "school": "policy",
+        "note": "Held: constructive on US AI, calls Nvidia's crisis a 'boon'; no market or Fed call",
+        "last_statement": "2026-11-16",
+        "changed_this_week": true,
+        "statement_summary": "Bloomberg TV: Nvidia CEO crisis an opportunity for US AI; Mag 7 erred on data centers",
+        "statement_url": "https://www.marketscreener.com/news/nouriel-roubini-sees-nvidia-crisis-as-a-boon-for-us-ai-ce785edfdd8fff26",
+        "gap": false
+      },
+      {
+        "name": "Slok",
+        "s12": -1,
+        "s24": -1,
+        "s36": 0,
+        "conviction": 3.0,
+        "school": "policy",
+        "note": "Held: Daily Sparks stay cautious - 'Global Equities Is a US Tech Bet' (concentration) and 'The Distress in Software Is About To Get Worse' (11-24); summary from titles only, pages not fetched",
+        "last_statement": "2026-11-23",
+        "changed_this_week": true,
+        "statement_summary": "Daily Spark: global equity exposure is effectively a US tech bet",
+        "statement_url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark/global-equities-is-a-us-tech-bet",
+        "gap": false
+      },
+      {
+        "name": "El-Erian",
+        "s12": -1,
+        "s24": -1,
+        "s36": 1,
+        "conviction": 4.0,
+        "school": "policy",
+        "note": "RAISED 24m -2->-1, GAP (mild): had 'completely lightened up on tech' before the selloff, now 'scaling in' very slowly while warning of forced selling, margin calls and widening tech CDS; calls the Dec 9 move a 'dovish hike'. Buying while warning",
+        "last_statement": "2026-11-25",
+        "changed_this_week": true,
+        "statement_summary": "Buying the tech dip 'very slowly'; Nvidia's 31% one-day rebound excessive, 'too big to wobble'",
+        "statement_url": "https://stocktwits.com/news-articles/markets/equity/mohamed-el-erian-is-buying-the-tech-dip-very-slowly-says-nvidia-is-too-big-to-wobble/cNbHNilR9mp",
+        "gap": true
+      },
+      {
+        "name": "Gross",
+        "s12": -1,
+        "s24": -1,
+        "s36": 0,
+        "conviction": 3.0,
+        "school": "macro",
+        "note": "MOVED CAUTIOUS from neutral: own nothing but 1-year T-bills, be cautious on stocks at record levels because higher yields will compress margins",
+        "last_statement": "2026-09-30",
+        "changed_this_week": true,
+        "statement_summary": "Investment Outlook / FT op-ed 'Don't own bonds and be cautious with stocks': 'be cautious with stocks at record levels as higher yields over time will contract profit margins'",
+        "statement_url": "https://williamhgross.com/dont-own-bonds-and-be-cautious-with-stocks/",
+        "gap": false
+      },
+      {
+        "name": "Buffett-Berkshire",
+        "s12": 1,
+        "s24": 1,
+        "s36": 1,
+        "conviction": 4.0,
+        "school": "value",
+        "note": "Held, GAP: Q3 13F (11-16, as of 9-30) a small net seller (~$2.4B bought vs ~$2.8B sold; BAC -5.7%, COF -61.7%; Lennar and DAL added) on ~$373-377B cash; Thanksgiving letter says confidence in Berkshire 'as strong as ever' but makes no market call - revealed preference still cautious",
+        "gap": true,
+        "last_statement": "2026-11-16",
+        "changed_this_week": true,
+        "statement_summary": "Q3 13F filed: net seller, no full exits; Thanksgiving letter gives $5.4B to foundations",
+        "statement_url": "https://www.crowdfundedwealth.com/articles/berkshire-hathaway-13f-q3-2026-holdings-bought-sold"
+      },
+      {
+        "name": "Marks",
+        "s12": -1,
+        "s24": -1,
+        "s36": 0,
+        "conviction": 3.0,
+        "school": "credit",
+        "note": "Held: AI 'isn't an illusion' but its value is 'largely a matter of faith'; flags ~$600B of AI debt issuance and S&P concentration, urges lenders to be 'exceptionally vigilant' - no valuation call",
+        "last_statement": "2026-11-11",
+        "changed_this_week": true,
+        "statement_summary": "Memo 'A Layman Thinks About AI': AI credit risks and circular financing",
+        "statement_url": "https://www.brookfield.com/views-news/insights/layman-thinks-about-ai",
+        "gap": false
+      },
+      {
+        "name": "Dimon",
+        "s12": -3,
+        "s24": -2,
+        "s36": -1,
+        "conviction": 3.5,
+        "school": "credit",
+        "note": "Held: Q3 call repeats deficits/sticky inflation/high asset prices/rising rates as risks; JPM cut buybacks and is tightening standards on loose leveraged-finance covenants - action now matches rhetoric",
+        "gap": false,
+        "last_statement": "2026-10-13",
+        "changed_this_week": true,
+        "statement_summary": "JPMorgan Q3 2026 call: 'high asset prices and fairly low credit losses' may not last; tightening lending standards; 'more uncertainty than normal' on 2027 NII",
+        "statement_url": "https://www.benzinga.com/node/62321579"
+      },
+      {
+        "name": "Summers",
+        "s12": -2,
+        "s24": -2,
+        "s36": -1,
+        "conviction": 3.0,
+        "school": "policy",
+        "note": "",
+        "last_statement": "2026-08-21 (baseline)",
+        "changed_this_week": false
+      },
+      {
+        "name": "Krugman",
+        "s12": -3,
+        "s24": -2,
+        "s36": -1,
+        "conviction": 3.5,
+        "school": "policy",
+        "note": "Held: 'The Big Splat' - post-Huang-reinstatement rally a 'one-day dead cat bounce', AI-bubble deflation resumed. Predates the Thanksgiving-week rally; rhetoric only, no positions",
+        "last_statement": "2026-11-25",
+        "changed_this_week": true,
+        "statement_summary": "Tech rally after Huang's reinstatement was a dead cat bounce; AI deflation resumes",
+        "statement_url": "https://paulkrugman.substack.com/p/the-big-splat",
+        "gap": false
+      },
+      {
+        "name": "Dalio",
+        "s12": -2,
+        "s24": -4,
+        "s36": -3,
+        "conviction": 5.0,
+        "school": "debt-cycle",
+        "note": "Held: Bridgewater Q3 13F cut SPY ~1.9M sh, IVV ~1.5M, NVDA ~1.2M (lagged, as of 9-30) - action matches the bearish debt-cycle talk",
+        "last_statement": "2026-11-16",
+        "changed_this_week": true,
+        "statement_summary": "Bridgewater Q3 13F: large cuts to SPY, IVV and NVDA; S&P funds now ~16.5% of a $23B US book",
+        "statement_url": "https://247wallst.com/investing/2026/11/22/billionaire-ray-dalios-bridgewater-keeps-16-of-its-23-billion-stock-portfolio-in-sp-500-index-funds-even-after-cutting-them/",
+        "gap": false
+      },
+      {
+        "name": "Rosenberg",
+        "s12": -3,
+        "s24": -3,
+        "s36": -2,
+        "conviction": 4.5,
+        "school": "bear",
+        "note": "Held: several regions and sectors already in bear markets; transports and copper flash economic weakness; Fed tightening will damage growth",
+        "last_statement": "2026-11-20",
+        "changed_this_week": true,
+        "statement_summary": "'Already in a Bear Market??' - seven-day global equity losing streak, transports and copper warning",
+        "statement_url": "https://www.earlymorningwithdave.com/p/anthropic-already-in-a-bear-market",
+        "gap": false
+      },
+      {
+        "name": "Grantham",
+        "s12": -3,
+        "s24": -4,
+        "s36": -3,
+        "conviction": 4.0,
+        "school": "value",
+        "note": "latest sourced statement is June 2026 - inside the 6-month window but not fresh this fortnight",
+        "last_statement": "2026-06-26",
+        "changed_this_week": true,
+        "statement_summary": "Calls this 'the most expensive market in American history'; a reversion to trend would be closer to a wipeout than a correction, and the odds an AI bubble does not bust are 'slim to none'",
+        "statement_url": "https://247wallst.com/investing/2026/06/26/jeremy-grantham-warns-u-s-stocks-could-plunge-70-in-the-most-expensive-market-in-history/"
+      },
+      {
+        "name": "Burry",
+        "s12": -2,
+        "s24": -3,
+        "s36": -2,
+        "conviction": 3.5,
+        "school": "value",
+        "note": "RAISED 12m -4->-2, 24m -4->-3, 36m -3->-2, conviction 4.5->3.5, GAP: closed remaining NDX puts two weeks after doubling them, cut NVDA puts ~75%, bought far-OTM NVDA calls, added JD/Tencent/BYD - book 'more long, and less short, than it has been in some time' (~25% cash, only PLTR and MET puts left). Says it is temporary and he'd short NVDA again near $200, so moved partway toward the positioning, not all the way. Self-disclosed Substack, reported secondhand, no 13F",
+        "last_statement": "2026-11-25",
+        "changed_this_week": true,
+        "statement_summary": "Closed last NDX puts; portfolio now mostly long apart from PLTR/MET puts and ~25% cash; still hunting shorts",
+        "statement_url": "https://leprivatebanker.com/2026/11/25/michael-burry-sells-his-last-nasdaq-100-puts-two-weeks-after-doubling-them-and-says-his-portfolio-is-now-mostly-long/",
+        "gap": true
+      }
+    ]
+  },
+  "reading_list": [],
+  "gaps": [
+    "FRED_API_KEY not set: FRED series served from cache or routine fallbacks."
+  ],
+  "meta": {
+    "inverted_recently": true,
+    "price_date": "2026-12-04",
+    "earnings_vintage": "2026-09-01"
+  }
+}
