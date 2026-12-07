@@ -8,9 +8,10 @@
   ],
   "fed": {
     "name": "Fed / Warsh",
-    "stance": "held 3.75-4.00% since 10-28; FOMC meets Dec 8-9 with a 25bp hike heavily priced going into the week; 2y fell 7bp to 4.79% on weak November payrolls 12-04",
-    "read": "policy headwind, tightening into softening labour data",
-    "as_of": "2026-12-04"
+    "stance": "held 3.75-4.00%; FOMC Dec 8-9 with a 25bp hike ~97% priced (Kalshi, 12-04) after weak November payrolls (-6k, unemployment 4.0%) pulled bets back from a larger move",
+    "read": "policy headwind - consensus expects a 'dovish hike'; Apollo/Slok call hiking a policy mistake",
+    "as_of": "2026-12-04",
+    "url": "https://fourweekmba.com/ai-kalshi-puts-a-25bp-fed-hike-at-97-after-weak-jobs-data/"
   },
   "roster": [
     {
@@ -20,11 +21,11 @@
       "s36": 4,
       "conviction": 3.5,
       "school": "strategist",
-      "note": "Held: 11-20 was probably the interim low of a correction, not a bear market; expects choppy trade and no V-shaped recovery by YE; AI trade 'limping'; wants a 50bp December hike. 7,500 target unchanged",
-      "last_statement": "2026-11-25",
+      "note": "Held: reaffirms 11-20 as the correction low; earnings keep growing if the economy expands (Roaring 2020s, no recession); semis multiples reset",
+      "last_statement": "2026-12-04",
       "changed_this_week": true,
-      "statement_summary": "Last Friday likely the interim low; no V-shaped recovery by year-end; Fed should hike 50bp",
-      "statement_url": "https://longbridge.com/en/news/306870152",
+      "statement_summary": "Says the S&P/Nasdaq correction bottomed 11-20; investors lost faith in AI but 'if the economy continues to grow, so will earnings'",
+      "statement_url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-says-sp-500-nasdaq-correction-bottomed-on-november-20-sees-earnings-growing-as-economy-expands/cN54uOjR9rq",
       "gap": false
     },
     {
@@ -34,25 +35,25 @@
       "s36": 5,
       "conviction": 5.0,
       "school": "strategist",
-      "note": "Held: ARK keeps rotating within innovation - 11-24 bought 751,710 Anthropic shares below IPO price plus CRSP/BEAM/GOOG/Kodiak; sold ARKB, crypto staking ETFs, META, NFLX, PLTR; sold ~$17M NVDA 11-20. Reshuffling, not de-risking",
-      "last_statement": "2026-11-24",
+      "note": "Held: still rotating within innovation; 12-02 ARKF trimmed NVDA/PLTR/CRWD/TOST, small CRSP add",
+      "last_statement": "2026-12-02",
       "changed_this_week": true,
-      "statement_summary": "ARK buys Anthropic, CRSP, BEAM, GOOG; sells ARKB, META, NFLX, PLTR",
-      "statement_url": "https://www.moomoo.com/community/feed/cathie-wood-s-investment-moves-on-november-24-she-increased-117675970199558",
+      "statement_summary": "ARK sold NVDA, PLTR, CRWD, TOST; only buy a small CRSP position - trades, no new commentary",
+      "statement_url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-sells-fintech-stock-that-is-up-21-this-quarter-trims-nvda-crwd-pltr-stakes/cN55SOTR9qV",
       "gap": false
     },
     {
       "name": "Lee",
-      "s12": 4,
+      "s12": 5,
       "s24": 3,
       "s36": 3,
       "conviction": 5.0,
       "school": "strategist",
-      "note": "Held: 11-24 FlashInsight - 2026 rhymes with 2018 (Fed tightening, midterms, ~10% drawdown) but AI pressure is a passing 'supply shock'; less downside into YE, positive 1/3/6m risk/reward; concedes 'a lot of technical damage' and did not restate the 8,200-8,400 target",
-      "last_statement": "2026-11-24",
+      "note": "RAISED 12m 4->5: 2027 has the 'best odds of a double-digit gain' since 2023, possibly +20%; Fundstrat 8,900 end-2027",
+      "last_statement": "2026-11-30",
       "changed_this_week": true,
-      "statement_summary": "2026 rhymes with 2018; positive risk/reward at 1/3/6 months despite technical damage",
-      "statement_url": "https://fundstratdirect.com/market-intelligence/fsi-snapshot/2026/11/29/stocks-see-wild-turkey-week-as-huang-returns-to-nvidia/",
+      "statement_summary": "CNBC: 2027 could be a +20% year; Fundstrat sees S&P 8,900 by end-2027, cites retail/hedge-fund de-risking as contrarian support",
+      "statement_url": "https://247wallst.com/investing/2026/12/01/fundstrats-tom-lee-says-2027-could-bring-a-20-gain-for-the-sp-500/",
       "gap": false
     },
     {
@@ -62,11 +63,11 @@
       "s36": 3,
       "conviction": 3.5,
       "school": "strategist",
-      "note": "Held: expected a 'snapback' after the rout on CNBC 11-23 - and got one (+5.6% week). Headline-level source only",
-      "last_statement": "2026-11-23",
+      "note": "Held: possible Nasdaq double bottom; substantial recovery if AI confidence returns; one 25bp hike, not a long cycle",
+      "last_statement": "2026-11-30",
       "changed_this_week": true,
-      "statement_summary": "Expect a snapback following last week's market rout",
-      "statement_url": "https://money.whatfinger.com/2026/11/23/expect-a-snapback-following-last-weeks-market-rout-says-whartons-jeremy-siegel/",
+      "statement_summary": "WisdomTree weekly: 'Markets Search for a Bottom as Economic Fundamentals Improve' - worst may be over; AI names and leveraged credit under stress",
+      "statement_url": "https://resources.wisdomtree.com/weekly-siegel-commentary",
       "gap": false
     },
     {
@@ -116,13 +117,13 @@
       "s12": -1,
       "s24": -1,
       "s36": 0,
-      "conviction": 3.0,
+      "conviction": 3.5,
       "school": "policy",
-      "note": "Held: Daily Sparks stay cautious - 'Global Equities Is a US Tech Bet' (concentration) and 'The Distress in Software Is About To Get Worse' (11-24); summary from titles only, pages not fetched",
-      "last_statement": "2026-11-23",
+      "note": "Held, conviction 3->3.5: run of Daily Sparks on AI concentration (tech ~48% of S&P), peak AI capex growth, and a December hike as a policy mistake",
+      "last_statement": "2026-12-01",
       "changed_this_week": true,
-      "statement_summary": "Daily Spark: global equity exposure is effectively a US tech bet",
-      "statement_url": "https://www.apollo.com/institutional/insights-news/insights/daily-spark/global-equities-is-a-us-tech-bet",
+      "statement_summary": "Daily Spark 'The FOMC Is Repeating the ECB's 2011 Mistake' - Fed should hold, not hike into slowing AI capex",
+      "statement_url": "https://www.apollo.com/insights-news/insights/daily-spark/the-fomc-is-repeating-the-ecbs-2011-mistake",
       "gap": false
     },
     {
@@ -132,12 +133,12 @@
       "s36": 1,
       "conviction": 4.0,
       "school": "policy",
-      "note": "RAISED 24m -2->-1, GAP (mild): had 'completely lightened up on tech' before the selloff, now 'scaling in' very slowly while warning of forced selling, margin calls and widening tech CDS; calls the Dec 9 move a 'dovish hike'. Buying while warning",
-      "last_statement": "2026-11-25",
+      "note": "Held: warns of 'incredible volatility' (~25% cumulative Nasdaq swings) and bad technicals becoming bad fundamentals; expects a 'dovish hike'",
+      "last_statement": "2026-11-29",
       "changed_this_week": true,
-      "statement_summary": "Buying the tech dip 'very slowly'; Nvidia's 31% one-day rebound excessive, 'too big to wobble'",
-      "statement_url": "https://stocktwits.com/news-articles/markets/equity/mohamed-el-erian-is-buying-the-tech-dip-very-slowly-says-nvidia-is-too-big-to-wobble/cNbHNilR9mp",
-      "gap": true
+      "statement_summary": "Nvidia's turbulent week previews bigger risks - asks whether the Nasdaq has lost its valuation anchor",
+      "statement_url": "https://stocktwits.com/news-articles/markets/equity/nvidia-turbulent-week-exposes-bigger-risks-el-erian-warns/cNRPD2XR9nX",
+      "gap": false
     },
     {
       "name": "Gross",
@@ -158,14 +159,14 @@
       "s12": 1,
       "s24": 1,
       "s36": 1,
-      "conviction": 4.0,
+      "conviction": 3.5,
       "school": "value",
-      "note": "Held, GAP: Q3 13F (11-16, as of 9-30) a small net seller (~$2.4B bought vs ~$2.8B sold; BAC -5.7%, COF -61.7%; Lennar and DAL added) on ~$373-377B cash; Thanksgiving letter says confidence in Berkshire 'as strong as ever' but makes no market call - revealed preference still cautious",
-      "gap": true,
-      "last_statement": "2026-11-16",
+      "note": "Held scores, conviction 4->3.5: Warren Buffett died 12-01 aged 96. Berkshire's voice now rests on Abel's capital allocation; last known Q3 cash ~$352B with buybacks ongoing",
+      "gap": false,
+      "last_statement": "2026-12-01",
       "changed_this_week": true,
-      "statement_summary": "Q3 13F filed: net seller, no full exits; Thanksgiving letter gives $5.4B to foundations",
-      "statement_url": "https://www.crowdfundedwealth.com/articles/berkshire-hathaway-13f-q3-2026-holdings-bought-sold"
+      "statement_summary": "Berkshire announces the death of Chairman Emeritus Warren Buffett; nothing on cash, buybacks or investment policy",
+      "statement_url": "https://berkshirehathaway.com/dec0126.pdf"
     },
     {
       "name": "Marks",
@@ -188,12 +189,12 @@
       "s36": -1,
       "conviction": 3.5,
       "school": "credit",
-      "note": "Held: Q3 call repeats deficits/sticky inflation/high asset prices/rising rates as risks; JPM cut buybacks and is tightening standards on loose leveraged-finance covenants - action now matches rhetoric",
+      "note": "Held: CNBC 12-02 - 'very complex environment' of wars, oil and deficits; companies should be more cautious on risk",
       "gap": false,
-      "last_statement": "2026-10-13",
+      "last_statement": "2026-12-02",
       "changed_this_week": true,
-      "statement_summary": "JPMorgan Q3 2026 call: 'high asset prices and fairly low credit losses' may not last; tightening lending standards; 'more uncertainty than normal' on 2027 NII",
-      "statement_url": "https://www.benzinga.com/node/62321579"
+      "statement_summary": "Urges more caution on risk amid wars, Iran/oil and government deficits",
+      "statement_url": "https://stocktwits.com/news-articles/markets/equity/jamie-dimon-urges-more-caution-on-risk-amid-very-complex-environment-of-wars-oil-deficits/cN5TkOOR9pk"
     },
     {
       "name": "Summers",
