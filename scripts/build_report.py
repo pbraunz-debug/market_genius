@@ -796,6 +796,18 @@ def update_sentiment(inputs, today, prev=None) -> tuple[dict, list[str], list[st
         return {"roster": [], "fed": {}}, [], []
     changes: list[str] = []
     statement_only: list[str] = []
+    # Roster additions made between runs live in data/sentiment_current.json with an
+    # "added" date. The previous report's snapshot predates them, so merge them in here
+    # (never into a rebuild of a week before they were added).
+    have = {r["name"].lower() for r in state.get("roster", [])}
+    for r in (load_json(cur_path, None) or {}).get("roster", []):
+        added = r.get("added")
+        if r["name"].lower() in have or not added or added > today.isoformat():
+            continue
+        state.setdefault("roster", []).append(json.loads(json.dumps(r)))
+        have.add(r["name"].lower())
+        changes.append(f"{r['name']}: added to the roster ({r.get('s12', 0):+d} / "
+                       f"{r.get('s24', 0):+d} / {r.get('s36', 0):+d}, conviction {r.get('conviction')})")
     by_name = {r["name"].lower(): r for r in state.get("roster", [])}
     for upd in inputs.get("sentiment_updates", []) or []:
         row = by_name.get(str(upd.get("name", "")).lower())

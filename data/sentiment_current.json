@@ -275,6 +275,24 @@
       "statement_summary": "Closed last NDX puts; portfolio now mostly long apart from PLTR/MET puts and ~25% cash; still hunting shorts",
       "statement_url": "https://leprivatebanker.com/2026/11/25/michael-burry-sells-his-last-nasdaq-100-puts-two-weeks-after-doubling-them-and-says-his-portfolio-is-now-mostly-long/",
       "gap": true
+    },
+    {
+      "name": "Thornton",
+      "full_name": "Levi Thornton",
+      "handle": "@levithorntonxc",
+      "source_url": "https://x.com/levithorntonxc",
+      "added": "2026-12-13",
+      "s12": 2,
+      "s24": 2,
+      "s36": 2,
+      "conviction": 3.0,
+      "school": "operator",
+      "note": "ADDED 2026-12-13, provisional seed from two posts (no stated price targets or horizons): constructive on the US - reads rising capex share of GDP as productivity, says the US can absorb Fed hikes Europe and Japan cannot; long semis / data centers / cybersecurity and says AI capex is not slowing. Names an AI capex stall as the real risk. Self-described positioning only, no filings to check",
+      "last_statement": "2026-12-13",
+      "changed_this_week": true,
+      "statement_summary": "X thread: capex up as a share of GDP is a distribution story, not a crash; expects stress abroad to push money into dollars and Treasuries while the Fed is still hiking",
+      "statement_url": "https://x.com/levithorntonxc/status/2132219283879211383",
+      "gap": false
     }
   ]
 }

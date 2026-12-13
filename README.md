@@ -1,7 +1,7 @@
 # market_genius — weekly froth dashboard
 
 A self-updating market-froth dashboard and sentiment report. Every Monday a cloud routine
-refreshes eight quantitative indicators, re-scores a roster of 19 investors and
+refreshes eight quantitative indicators, re-scores a roster of 20 investors and
 economists, picks 3–5 things worth reading, emails the result, and commits the report to
 `reports/` so future Claude Code sessions can discuss the trend with full history.
 

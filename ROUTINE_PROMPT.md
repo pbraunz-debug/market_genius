@@ -84,7 +84,8 @@ pipeline flag it.
    and report the failure with the Resend response body in your summary.
 
 == PASS TWO: enrich ==
-7. Sentiment. For each of the 19 names in FRAMEWORK.md, search for statements, letters,
+7. Sentiment. For every name on the FRAMEWORK.md section 4 roster (baseline table plus
+   "Added since baseline"), search for statements, letters,
    filings, interviews or 13F changes from the LAST TWO WEEKS. Skip the quiet ones
    entirely - omitting a name leaves last week's scores untouched, which is the correct
    behaviour, so a partial sweep is a valid outcome and not a reason to delay the report.

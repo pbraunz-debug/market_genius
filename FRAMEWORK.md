@@ -142,14 +142,14 @@ is regime, not timing**.
 
 ---
 
-## 4. Sentiment roster (19 voices + the Fed)
+## 4. Sentiment roster (20 voices + the Fed)
 
 Track **only statements, letters, filings, and interviews from the last 6 months**; newer
 supersedes older. For each name record:
 
 - direction score at **12 / 24 / 36 months**, each `−5 … +5` (negative = bearish)
 - **conviction** 1–5
-- **school**: strategist · macro · macro-trader · policy · credit · value · debt-cycle · bear
+- **school**: strategist · macro · macro-trader · policy · credit · value · debt-cycle · bear · operator
 - **rhetoric-vs-positioning gap** — flag it whenever 13Fs, cash levels, or actual trades
   contradict the talk. Revealed preference beats quotes.
 
@@ -177,6 +177,21 @@ Seeded into `data/sentiment_baseline.json` so week 1 has a diff basis.
 | Rosenberg | −2 / −3 / −2 | 4 | bear | |
 | Grantham | −3 / −4 / −3 | 4 | value | |
 | Burry | −4 / −4 / −2 | 5 | value | puts on NVDA / PLTR / SOXX |
+
+### Added since baseline
+Seeded into `data/sentiment_current.json` with an `added` date; the next run merges them
+into the roster automatically.
+
+| Name | Added | Seed 12/24/36 | Conv. | School | Where to look |
+|------|-------|---------------|-------|--------|---------------|
+| Thornton (Levi Thornton, [@levithorntonxc](https://x.com/levithorntonxc)) | 2026-12-13 | +2 / +2 / +2 | 3 | operator | X only |
+
+**Thornton** is a founder / landlord / equity investor posting commentary on X, not an
+institutional voice: no letters, filings or 13Fs, and too small to show up in web search.
+Read his X profile directly (a browser tool if the run has one; `WebFetch` on x.com is
+blocked). If the profile cannot be read, leave his scores untouched and list him under
+"names not reached". Positioning is self-described, so the rhetoric-vs-positioning check
+cannot be run against filings - say so rather than marking the gap clean.
 
 **Fed / Warsh:** hold 3.50–3.75%, hike-bias dot plot — treat as a **policy headwind**.
 

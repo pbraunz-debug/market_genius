@@ -96,7 +96,7 @@
   <!-- 4. sentiment snapshot -->
   <tr>
     <td style="padding:20px 24px 0 24px;">
-      <div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6b7280;font-weight:700;">Sentiment snapshot &middot; 19 voices (12m / 24m / 36m)</div>
+      <div style="font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#6b7280;font-weight:700;">Sentiment snapshot &middot; {{ sentiment.bears|length + sentiment.middle|length + sentiment.bulls|length }} voices (12m / 24m / 36m)</div>
       <table role="presentation" width="100%" cellpadding="0" cellspacing="0" border="0" style="margin-top:10px;border-collapse:collapse;">
         <tr valign="top">
           {% for bucket, label, color in [('bears', 'Bears', '#b42318'), ('middle', 'Middle', '#b58900'), ('bulls', 'Bulls', '#1a7f37')] %}
