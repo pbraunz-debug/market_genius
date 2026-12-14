@@ -1,205 +1,52 @@
 {
-  "research_date": "2026-12-07",
+  "research_date": "2026-12-14",
   "spx_current": {
-    "level": 7297.07,
-    "date": "2026-12-04",
-    "source": "S&P 500 close 2026-12-04, -1.47% on the day (AI/semis sell-off, Nvidia -7.8%, weak November payrolls); essentially flat on the week vs 7,297.49 in the 2026-11-30 report (portfolio-terminal; BBN Times agrees)",
-    "url": "https://portfolio-terminal.com/markets/stock-market-close/december-4-2026"
+    "level": 7066.17,
+    "date": "2026-12-11",
+    "source": "S&P 500 close 2026-12-11, +0.3% on the day, -3.2% (-230.90) on the week after the Fed hike and AI-funding sell-off (AP table via La Nacion)",
+    "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
   },
   "cape_web": {
     "value": 38.3,
-    "source": "thetrading.tools Shiller CAPE 38.3x, December 2026 (same monthly-average source as last report's 39.4). Alternatives: gurufocus 37.77 (Dec 2026)",
+    "source": "thetrading.tools Shiller CAPE 38.3x, December 2026 monthly (provisional, obs 2026-12-01; same source as last report). Alternative: gurufocus daily 36.6 (2026-12-14), reflecting the -3.2% week",
     "url": "https://www.thetrading.tools/shiller-cape",
-    "as_of": "2026-12-04"
+    "as_of": "2026-12-01"
   },
   "buffett_indicator": {
-    "value": 228,
-    "source": "thetrading.tools market-close estimate 228% at 2026-12-04, ex-fund-shares basis (official Q2-2026 238%; 287% incl. fund shares). Same source family as last report. Alternative: gurufocus 223.8% (Dec 2026)",
+    "value": 220,
+    "source": "thetrading.tools market-close estimate 220% at 2026-12-11, ex-fund-shares basis (Q3-2026 quarter-end 237%). Same source family as last report (228). Alternative: gurufocus 213.8% (2026-12-11)",
     "url": "https://www.thetrading.tools/manuals/buffett-indicator",
-    "as_of": "2026-12-04"
+    "as_of": "2026-12-11"
   },
   "fiscal": {
     "deficit_pct_gdp": 6.1,
     "debt_to_gdp": 122.6,
-    "source": "Treasury final FY2026 statement (2026-10-16): deficit $1.99tn, ~6.1% of GDP - still the latest full-year figure; FY2027 opened with a $404bn October deficit (CRFB). Gross debt/GDP 122.6% is the stale Q1-2026 GFDEGDQ188S print",
+    "source": "Treasury final FY2026 statement: deficit $1.99tn, ~6.1% of GDP - still the latest full-year figure. Gross debt/GDP 122.6% is the stale Q1-2026 GFDEGDQ188S print",
     "url": "https://www.crfb.org/press-releases/treasury-confirms-404-billion-deficit-first-month-fiscal-year-2027",
     "as_of": "2026-10-16"
   },
   "cpi_fallback": {
     "annual_rate_pct": 3.7,
-    "source": "No new CPI print; September's 3.7% y/y remains the latest official annual rate. November CPI due 2026-12-10",
-    "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
-    "as_of": "2026-11-10"
+    "source": "BLS November 2026 CPI (released 2026-12-10): -0.1% m/m, 3.7% y/y, unchanged from September",
+    "url": "https://www.bls.gov/news.release/archives/cpi_12102026.pdf",
+    "as_of": "2026-12-10"
   },
   "fred_fallback": {
-    "DGS10": 5.01,
-    "T10Y2Y": 0.22,
-    "BAMLH0A0HYM2": 348,
-    "source": "FRED_API_KEY absent this run. DGS10 5.01% and 2y 4.79% at the 2026-12-04 close (Treasury yields via FactIQ, both -7bp on the day after weak payrolls) -> T10Y2Y +0.22 vs +0.25. HY OAS 3.48% = 348bps at 2026-12-03 (equibles FRED mirror; no 12-04 print yet) - a 29bp TIGHTENING vs 377 in the last report",
-    "as_of": "2026-12-04"
+    "DGS10": 4.88,
+    "T10Y2Y": 0.14,
+    "BAMLH0A0HYM2": 376,
+    "source": "FRED_API_KEY absent this run. DGS10 4.88% and 2y 4.74% at the 2026-12-11 close (Advisor Perspectives Treasury snapshot) -> T10Y2Y +0.14 vs +0.22. HY OAS 3.76% = 376bps at 2026-12-10 (Money Flows weekly citing FRED; +28bp from 3.48%) - a 28bp WIDENING vs 348 in the last report",
+    "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/11/treasury-yields-snapshot-december-11-2026",
+    "as_of": "2026-12-11"
   },
   "curve_post_inversion": true,
   "_curve_note": "2s10s un-inverted 2024-09-05, inside the trailing 36 months until Sept 2027, so the FRAMEWORK 1.7 post-inversion asterisk applies.",
   "fed": {
-    "stance": "held 3.75-4.00%; FOMC Dec 8-9 with a 25bp hike ~97% priced (Kalshi, 12-04) after weak November payrolls (-6k, unemployment 4.0%) pulled bets back from a larger move",
-    "read": "policy headwind - consensus expects a 'dovish hike'; Apollo/Slok call hiking a policy mistake",
-    "as_of": "2026-12-04",
-    "url": "https://fourweekmba.com/ai-kalshi-puts-a-25bp-fed-hike-at-97-after-weak-jobs-data/"
+    "stance": "hiked 25bp to 4.00-4.25% on 2026-12-09, unanimous 12-0; Warsh dot plot signals two more hikes in 2027",
+    "read": "policy headwind - tightening into weak payrolls and 3.7% CPI",
+    "as_of": "2026-12-09",
+    "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
   },
-  "sentiment_updates": [
-    {
-      "name": "Yardeni",
-      "s12": 2,
-      "s24": 3,
-      "s36": 4,
-      "conviction": 3.5,
-      "note": "Held: reaffirms 11-20 as the correction low; earnings keep growing if the economy expands (Roaring 2020s, no recession); semis multiples reset",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-04",
-        "summary": "Says the S&P/Nasdaq correction bottomed 11-20; investors lost faith in AI but 'if the economy continues to grow, so will earnings'",
-        "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-says-sp-500-nasdaq-correction-bottomed-on-november-20-sees-earnings-growing-as-economy-expands/cN54uOjR9rq"
-      }
-    },
-    {
-      "name": "Wood",
-      "s12": 4,
-      "s24": 4,
-      "s36": 5,
-      "conviction": 5,
-      "note": "Held: still rotating within innovation; 12-02 ARKF trimmed NVDA/PLTR/CRWD/TOST, small CRSP add",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-02",
-        "summary": "ARK sold NVDA, PLTR, CRWD, TOST; only buy a small CRSP position - trades, no new commentary",
-        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-sells-fintech-stock-that-is-up-21-this-quarter-trims-nvda-crwd-pltr-stakes/cN55SOTR9qV"
-      }
-    },
-    {
-      "name": "Lee",
-      "s12": 5,
-      "s24": 3,
-      "s36": 3,
-      "conviction": 5,
-      "note": "RAISED 12m 4->5: 2027 has the 'best odds of a double-digit gain' since 2023, possibly +20%; Fundstrat 8,900 end-2027",
-      "gap": false,
-      "statement": {
-        "date": "2026-11-30",
-        "summary": "CNBC: 2027 could be a +20% year; Fundstrat sees S&P 8,900 by end-2027, cites retail/hedge-fund de-risking as contrarian support",
-        "url": "https://247wallst.com/investing/2026/12/01/fundstrats-tom-lee-says-2027-could-bring-a-20-gain-for-the-sp-500/"
-      }
-    },
-    {
-      "name": "Siegel",
-      "s12": 2,
-      "s24": 3,
-      "s36": 3,
-      "conviction": 3.5,
-      "note": "Held: possible Nasdaq double bottom; substantial recovery if AI confidence returns; one 25bp hike, not a long cycle",
-      "gap": false,
-      "statement": {
-        "date": "2026-11-30",
-        "summary": "WisdomTree weekly: 'Markets Search for a Bottom as Economic Fundamentals Improve' - worst may be over; AI names and leveraged credit under stress",
-        "url": "https://resources.wisdomtree.com/weekly-siegel-commentary"
-      }
-    },
-    {
-      "name": "Slok",
-      "s12": -1,
-      "s24": -1,
-      "s36": 0,
-      "conviction": 3.5,
-      "note": "Held, conviction 3->3.5: run of Daily Sparks on AI concentration (tech ~48% of S&P), peak AI capex growth, and a December hike as a policy mistake",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-01",
-        "summary": "Daily Spark 'The FOMC Is Repeating the ECB's 2011 Mistake' - Fed should hold, not hike into slowing AI capex",
-        "url": "https://www.apollo.com/insights-news/insights/daily-spark/the-fomc-is-repeating-the-ecbs-2011-mistake"
-      }
-    },
-    {
-      "name": "El-Erian",
-      "s12": -1,
-      "s24": -1,
-      "s36": 1,
-      "conviction": 4,
-      "note": "Held: warns of 'incredible volatility' (~25% cumulative Nasdaq swings) and bad technicals becoming bad fundamentals; expects a 'dovish hike'",
-      "gap": false,
-      "statement": {
-        "date": "2026-11-29",
-        "summary": "Nvidia's turbulent week previews bigger risks - asks whether the Nasdaq has lost its valuation anchor",
-        "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-turbulent-week-exposes-bigger-risks-el-erian-warns/cNRPD2XR9nX"
-      }
-    },
-    {
-      "name": "Buffett-Berkshire",
-      "s12": 1,
-      "s24": 1,
-      "s36": 1,
-      "conviction": 3.5,
-      "note": "Held scores, conviction 4->3.5: Warren Buffett died 12-01 aged 96. Berkshire's voice now rests on Abel's capital allocation; last known Q3 cash ~$352B with buybacks ongoing",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-01",
-        "summary": "Berkshire announces the death of Chairman Emeritus Warren Buffett; nothing on cash, buybacks or investment policy",
-        "url": "https://berkshirehathaway.com/dec0126.pdf"
-      }
-    },
-    {
-      "name": "Dimon",
-      "s12": -3,
-      "s24": -2,
-      "s36": -1,
-      "conviction": 3.5,
-      "note": "Held: CNBC 12-02 - 'very complex environment' of wars, oil and deficits; companies should be more cautious on risk",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-02",
-        "summary": "Urges more caution on risk amid wars, Iran/oil and government deficits",
-        "url": "https://stocktwits.com/news-articles/markets/equity/jamie-dimon-urges-more-caution-on-risk-amid-very-complex-environment-of-wars-oil-deficits/cN5TkOOR9pk"
-      }
-    }
-  ],
-  "reading_list": [
-    {
-      "title": "Berkshire Hathaway Announces the Passing of Warren E. Buffett, its Chairman Emeritus",
-      "url": "https://berkshirehathaway.com/dec0126.pdf",
-      "source": "Berkshire Hathaway press release",
-      "date": "2026-12-01",
-      "primary": true,
-      "why": "Buffett-Berkshire: the roster's cash-pile-as-valuation-signal voice is gone; from here Abel's cash and buyback choices are the house read on the Buffett indicator"
-    },
-    {
-      "title": "The Employment Situation - November 2026",
-      "url": "https://www.dol.gov/newsroom/economicdata/empsit_12042026.pdf",
-      "source": "U.S. Bureau of Labor Statistics",
-      "date": "2026-12-04",
-      "primary": true,
-      "why": "HY spreads and yield curve: payrolls -6k with downward revisions, into an FOMC with a hike priced - weak labour plus tighter policy is the setup that widens spreads from ~348bp"
-    },
-    {
-      "title": "The FOMC Is Repeating the ECB's 2011 Mistake",
-      "url": "https://www.apollo.com/insights-news/insights/daily-spark/the-fomc-is-repeating-the-ecbs-2011-mistake",
-      "source": "Apollo Daily Spark (Torsten Slok)",
-      "date": "2026-12-01",
-      "primary": true,
-      "why": "Slok and the Fed block: argues a December hike into slowing AI capex is a policy error - the policy-headwind read in its sharpest form"
-    },
-    {
-      "title": "Nvidia files NT 10-Q, discloses material weaknesses in internal controls",
-      "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses",
-      "source": "StockAnalysis (on Nvidia's SEC Form NT 10-Q)",
-      "date": "2026-12-04",
-      "primary": false,
-      "why": "12m momentum (the top-signal trigger): the index's largest AI weight fell 7.8% on 12-04; 10-Q due 12-09, the FOMC decision day"
-    },
-    {
-      "title": "Nvidia, OpenAI earnings revelations send tech stocks lower",
-      "url": "https://siliconangle.com/2026/12/04/nvidia-openai-earnings-revelations-send-tech-stocks-lower/",
-      "source": "SiliconANGLE",
-      "date": "2026-12-04",
-      "primary": false,
-      "why": "Marks ('matter of faith') and Krugman (AI bubble): an OpenAI revenue shortfall and a smaller funding round are the AI-revenue gap their theses predict"
-    }
-  ]
+  "sentiment_updates": [],
+  "reading_list": []
 }

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-14",
   "note": "Baseline roster as developed in conversation. Week 1 diffs against this file. scripts/build_report.py copies it to data/sentiment_current.json on first run and updates that file thereafter; this baseline is never overwritten.",
   "excluded_by_request": [
     "Ackman",
@@ -8,10 +8,10 @@
   ],
   "fed": {
     "name": "Fed / Warsh",
-    "stance": "held 3.75-4.00%; FOMC Dec 8-9 with a 25bp hike ~97% priced (Kalshi, 12-04) after weak November payrolls (-6k, unemployment 4.0%) pulled bets back from a larger move",
-    "read": "policy headwind - consensus expects a 'dovish hike'; Apollo/Slok call hiking a policy mistake",
-    "as_of": "2026-12-04",
-    "url": "https://fourweekmba.com/ai-kalshi-puts-a-25bp-fed-hike-at-97-after-weak-jobs-data/"
+    "stance": "hiked 25bp to 4.00-4.25% on 2026-12-09, unanimous 12-0; Warsh dot plot signals two more hikes in 2027",
+    "read": "policy headwind - tightening into weak payrolls and 3.7% CPI",
+    "as_of": "2026-12-09",
+    "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
   },
   "roster": [
     {
