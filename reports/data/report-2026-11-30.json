@@ -82,7 +82,7 @@
     "Slok",
     "Krugman"
   ],
-  "top_signal": null,
+  "top_signal": "TOP-SIGNAL WATCH: 12-month momentum is turning DOWN (score 3.41 on 2026-11-02 -> 3.01 over four weeks; this week's +0.51 bounce does not undo the slide, now +4.8%) while valuation stays red (CAPE, Buffett and price-vs-trend average 4.79). FRAMEWORK 1.5 calls that combination the classic top signal. Credit is confirming: HY OAS 326 -> 377bps over the same span. This is the pattern to watch, not the composite, which can sit still while its parts rotate.",
   "sentiment_snapshot": {
     "as_of": "2026-11-30",
     "note": "Baseline roster as developed in conversation. Week 1 diffs against this file. scripts/build_report.py copies it to data/sentiment_current.json on first run and updates that file thereafter; this baseline is never overwritten.",
