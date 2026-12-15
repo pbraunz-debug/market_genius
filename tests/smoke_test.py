@@ -39,7 +39,36 @@ def run(inputs_path, label):
     return proc.stderr, html
 
 
+def top_signal_checks():
+    print("\n== top-signal banner (FRAMEWORK 1.5) ==")
+    import datetime as dt
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import build_report as b
+
+    def rep(date, mom, hy=300.0, val=4.8):
+        ind = {k: {"score": val} for k in ("cape", "buffett", "trend")}
+        ind["momentum"] = {"score": mom, "display": "+1.0%"}
+        ind["hy_spread"] = {"value": hy}
+        return {"date": date, "indicators": ind}
+
+    today = dt.date(2026, 3, 29)
+    base, prev = rep("2026-03-01", 3.6), rep("2026-03-22", 3.3)
+    check(b.top_signal(rep("x", 3.1)["indicators"], prev) is not None,
+          "weekly leg fires on a >0.1 drop")
+    s = b.top_signal(rep("x", 3.32, hy=320)["indicators"], prev, base, today)
+    check(s is not None and "over four weeks" in s,
+          "four-week leg fires when the weekly move is flat")
+    check(s is not None and "HY OAS 300 -> 320" in s, "credit compared over the four-week span")
+    check(b.top_signal(rep("x", 3.32)["indicators"], prev, rep("2026-03-01", 3.5), today) is None,
+          "four-week drop under 0.25 does not fire")
+    check(b.top_signal(rep("x", 3.32)["indicators"], prev, rep("2026-03-15", 3.6), today) is None,
+          "lookback under 21 days is ignored")
+    check(b.top_signal(rep("x", 3.0, val=3.9)["indicators"], prev, base, today) is None,
+          "no banner when valuation is below red")
+
+
 def main():
+    top_signal_checks()
     if not (ROOT / "data" / "cache" / "shiller.csv").exists():
         print("no cached Shiller data yet - run `make build` once online first", file=sys.stderr)
         return 2

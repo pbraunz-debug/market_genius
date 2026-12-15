@@ -131,7 +131,9 @@ or a **scoring anchor**, mirror it in the `INDICATORS` / `ANCHORS` blocks at the
 FRAMEWORK §1.5 singles out one combination as the classic top: momentum turning down while
 valuation stays red. The pipeline checks for it on every run and, when it fires, puts a
 **TOP-SIGNAL WATCH** banner above everything else in the report — including whether credit
-is confirming. It fires on a falling momentum score plus red valuation, which means it can
+is confirming. "Falling" is checked two ways: week over week (a drop of more than 0.1) and
+against the report four weeks earlier (a drop of more than 0.25), so a slow slide doesn't
+flicker the banner on and off. It fires on a falling momentum score plus red valuation, which means it can
 fire while the composite is flat or even falling. That is the point: the composite averages
 a rotation away.
 

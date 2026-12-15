@@ -77,9 +77,12 @@ for **momentum turning DOWN while valuation stays red** — that combination is 
 top signal.
 
 The pipeline detects this automatically and raises a **TOP-SIGNAL WATCH** banner at the
-top of the report whenever the momentum score has fallen more than 0.1 since the previous
-report *and* the mean of the CAPE, Buffett and price-vs-trend scores is 4.0 or above. When
-HY spreads widened over the same span, the banner says so too — credit confirming is what
+top of the report whenever momentum is turning down *and* the mean of the CAPE, Buffett and
+price-vs-trend scores is 4.0 or above. "Turning down" means either the momentum score fell
+more than 0.1 since the previous report, or it fell more than 0.25 against the report from
+about four weeks earlier (at least 21 days back). The four-week leg keeps the banner on
+through a sustained slide that pauses or bounces for a week. When HY spreads widened over
+the same span, the banner says so too — credit confirming is what
 separates a rotation from a turn. The banner matters more than the composite, which can
 sit still while its components rotate underneath it.
 

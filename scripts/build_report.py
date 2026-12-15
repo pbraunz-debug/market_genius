@@ -879,15 +879,29 @@ def trend_arrows(indicators, four_wk):
         i["trend"] = "^" if d > 0.1 else ("v" if d < -0.1 else "=")
 
 
-def top_signal(indicators, prev):
+# FRAMEWORK 1.5 top-signal thresholds. The weekly leg catches a sharp one-week drop; the
+# four-week leg keeps the banner on through a sustained slide that pauses or bounces
+# slightly in a single week (week-over-week alone made the banner flicker on and off).
+TOP_SIGNAL_WEEKLY_DROP = 0.1
+TOP_SIGNAL_FOUR_WEEK_DROP = 0.25
+TOP_SIGNAL_VALUATION_RED = 4.0
+TOP_SIGNAL_MIN_LOOKBACK_DAYS = 21
+
+
+def _score(report, key, field="score"):
+    return ((report or {}).get("indicators", {}).get(key) or {}).get(field)
+
+
+def top_signal(indicators, prev, four_wk=None, today=None):
     """FRAMEWORK 1.5: momentum turning DOWN while valuation stays red is the classic top.
 
     Returns a sentence when that combination is live, else None. Valuation "red" is the
-    mean of the CAPE, Buffett and price-vs-trend scores at 4.0 or above.
+    mean of the CAPE, Buffett and price-vs-trend scores at 4.0 or above. "Turning down" is
+    either a week-over-week momentum-score drop of more than 0.1, or a drop of more than
+    0.25 against the report from roughly four weeks earlier (at least 21 days back).
     """
     mom = indicators.get("momentum") or {}
-    prev_mom = ((prev or {}).get("indicators", {}).get("momentum") or {}).get("score")
-    if mom.get("score") is None or prev_mom is None:
+    if mom.get("score") is None:
         return None
     val = [
         (indicators.get(k) or {}).get("score")
@@ -896,24 +910,58 @@ def top_signal(indicators, prev):
     val = [v for v in val if v is not None]
     if not val:
         return None
-    drop = mom["score"] - prev_mom
     val_mean = sum(val) / len(val)
-    if drop > -0.1 or val_mean < 4.0:
+    if val_mean < TOP_SIGNAL_VALUATION_RED:
         return None
+
+    prev_mom = _score(prev, "momentum")
+    weekly = prev_mom is not None and mom["score"] - prev_mom < -TOP_SIGNAL_WEEKLY_DROP
+
+    base_mom = None
+    if four_wk and four_wk is not prev and four_wk.get("date"):
+        gap_days = None
+        if today is not None:
+            gap_days = (today - dt.date.fromisoformat(four_wk["date"])).days
+        if gap_days is None or gap_days >= TOP_SIGNAL_MIN_LOOKBACK_DAYS:
+            base_mom = _score(four_wk, "momentum")
+    monthly = base_mom is not None and mom["score"] - base_mom < -TOP_SIGNAL_FOUR_WEEK_DROP
+
+    if not (weekly or monthly):
+        return None
+
+    if weekly:
+        move = f"score {prev_mom:.2f} -> {mom['score']:.2f} this week"
+        if monthly:
+            move += f", {base_mom:.2f} four weeks ago"
+        credit_base = prev
+    else:
+        week_note = ""
+        if prev_mom is not None:
+            wk = mom["score"] - prev_mom
+            week_note = (
+                f"; this week's {wk:+.2f} bounce does not undo the slide" if wk > 0
+                else f"; {wk:+.2f} this week, a slow grind rather than a one-week drop"
+            )
+        move = (
+            f"score {base_mom:.2f} on {four_wk['date']} -> {mom['score']:.2f} over four "
+            f"weeks{week_note}"
+        )
+        credit_base = four_wk
+
     hy = indicators.get("hy_spread") or {}
-    prev_hy = ((prev or {}).get("indicators", {}).get("hy_spread") or {}).get("value")
+    base_hy = _score(credit_base, "hy_spread", "value")
     credit = ""
-    if hy.get("value") is not None and prev_hy is not None and hy["value"] > prev_hy:
+    if hy.get("value") is not None and base_hy is not None and hy["value"] > base_hy:
         credit = (
-            f" Credit is confirming: HY OAS {prev_hy:.0f} -> {hy['value']:.0f}bps over the "
+            f" Credit is confirming: HY OAS {base_hy:.0f} -> {hy['value']:.0f}bps over the "
             "same span."
         )
     return (
-        f"TOP-SIGNAL WATCH: 12-month momentum is turning DOWN (score {prev_mom:.2f} -> "
-        f"{mom['score']:.2f}, now {mom['display']}) while valuation stays red (CAPE, Buffett "
-        f"and price-vs-trend average {val_mean:.2f}). FRAMEWORK 1.5 calls that combination "
-        f"the classic top signal.{credit} This is the pattern to watch, not the composite, "
-        "which can sit still while its parts rotate."
+        f"TOP-SIGNAL WATCH: 12-month momentum is turning DOWN ({move}, now "
+        f"{mom['display']}) while valuation stays red (CAPE, Buffett and price-vs-trend "
+        f"average {val_mean:.2f}). FRAMEWORK 1.5 calls that combination the classic top "
+        f"signal.{credit} This is the pattern to watch, not the composite, which can sit "
+        "still while its parts rotate."
     )
 
 
@@ -1173,7 +1221,7 @@ def main() -> int:
     composite, weight_covered = composite_of(indicators)
     band_label, band_color, band_name = band_for(composite) if composite is not None else ("no composite", "#666", "grey")
 
-    signal = top_signal(indicators, prev)
+    signal = top_signal(indicators, prev, four_wk, today)
     sentiment_state, sentiment_changes, statement_only = update_sentiment(inputs, today, prev)
     buckets = split_roster(sentiment_state.get("roster", []))
 
