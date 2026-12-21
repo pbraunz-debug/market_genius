@@ -47,6 +47,202 @@
     "as_of": "2026-12-09",
     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
   },
-  "sentiment_updates": [],
-  "reading_list": []
+  "sentiment_updates": [
+    {
+      "name": "Yardeni",
+      "s12": 2,
+      "s24": 3,
+      "s36": 4,
+      "conviction": 3.5,
+      "note": "Held: 12-14 note - AI buildout may slow but won't stop, 70% odds of no recession through 2030, one more hike in Jan then pause at 4.25-4.50% (50-75bp more would be too restrictive); 12-16 sees an early Santa rally",
+      "gap": false,
+      "statement": {
+        "date": "2026-12-16",
+        "summary": "'Santa may have made an early appearance'; earnings helped restore confidence in the AI trade; contrarian sentiment 'pretty bullish'",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-good-signs-sp500-signal-ed-yardeni-early-santa-rally/cNdcIwJRacp"
+      }
+    },
+    {
+      "name": "Wood",
+      "s12": 4,
+      "s24": 4,
+      "s36": 5,
+      "conviction": 5,
+      "note": "Held: ARK keeps rotating out of mega-cap AI (NVDA trimmed again, PLTR/AMZN/META/SHOP sold) into biotech (ABSI ~$58M 12-15/16, CRSP), nuclear (XE) and defense (KTOS, AVAV) - rotation, not de-risking; no new commentary",
+      "gap": false,
+      "statement": {
+        "date": "2026-12-16",
+        "summary": "ARK buys ABSI for a second day; sells NVDA, PLTR, AMZN, META, SHOP, CDNA",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO"
+      }
+    },
+    {
+      "name": "Lee",
+      "s12": 5,
+      "s24": 3,
+      "s36": 3,
+      "conviction": 5,
+      "note": "Held: 12-15 blamed the drawdown on a 'buyers strike' and kept buying the AI dip; 12-17 says the strike is 'largely over', overweight tech, 'tech leads in 2027', Fed hawkishness 'needless'",
+      "gap": false,
+      "statement": {
+        "date": "2026-12-17",
+        "summary": "'The buyer strike is largely over'; overweight tech, buying the AI dip",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-buyer-strike-largely-over-chip-stocks-rally-warns-playing-defense/cNddI8bRaPc"
+      }
+    },
+    {
+      "name": "Siegel",
+      "s12": 2,
+      "s24": 3,
+      "s36": 3,
+      "conviction": 3.5,
+      "note": "Held: dots more hawkish than he wanted, wants one-and-done or at most one more; 'a slowdown, not a recession'; market 'not undervalued' but not overvalued; 10y-FF spread under 80bp vs 107bp average",
+      "gap": false,
+      "statement": {
+        "date": "2026-12-14",
+        "summary": "WisdomTree weekly: Fed turned hawkish as inflation eases; slowdown not recession; market fairly valued",
+        "url": "https://advisoranalyst.com/2026/12/14/jeremy-siegel-fed-turns-hawkish-as-inflation-pressures-ease.html/"
+      }
+    },
+    {
+      "name": "Sonders",
+      "s12": 1,
+      "s24": 1,
+      "s36": 0,
+      "conviction": 3,
+      "note": "Held: average S&P member drew down ~29% vs ~9-12% for the index; forward P/E compressed to ~17; 2027 EPS growth ~80% tech, ~60% of that NVDA+MU; hyperscaler capex growth 'already rolling over'; no 'Warsh put'",
+      "gap": false,
+      "statement": {
+        "date": "2026-12-13",
+        "summary": "RiskReversal podcast: portfolios are 'one big bet on AI'; record index-vs-member drawdown gap; expects late-2027 estimate cuts",
+        "url": "https://podscan.fm/e/ep_3eoyjmk4nmlormbk"
+      }
+    },
+    {
+      "name": "Slok",
+      "s12": -1,
+      "s24": -1,
+      "s36": 0,
+      "conviction": 3.5,
+      "note": "Held: Apollo 2027 Data Center Outlook (12-16) details the AI-capex-slowdown/credit-widening call (>$420bn hyperscaler bonds since 2025, ~$3.9trn off-balance-sheet commitments); 12-20 says the Fed should not hike again",
+      "gap": false,
+      "statement": {
+        "date": "2026-12-16",
+        "summary": "2027 Data Center Outlook: hyperscaler capex growth slowing; data-center ABS spreads and big-tech CDS widening",
+        "url": "https://www.apollo.com/content/dam/apolloaem/pdf/daily-spark/2026/dec/16/121626-DataCenters.pdf"
+      }
+    },
+    {
+      "name": "El-Erian",
+      "s12": -1,
+      "s24": -1,
+      "s36": 1,
+      "conviction": 4,
+      "note": "Held: names a 'tech accident' (cyber, rogue AI agents, financing stop) as the unpriced 2027 fat tail; low end of HY 'complete carnage'; Dec hike showed Warsh's resolve",
+      "gap": false,
+      "statement": {
+        "date": "2026-12-10",
+        "summary": "CNBC: the 'fat tail for next year is a tech accident' and markets are not pricing it",
+        "url": "https://stocktwits.com/news-articles/markets/equity/mohamed-el-erian-warns-of-tech-accident-in-2027-calls-cyber-risk-rogue-ai-agents-a-fat-tail-markets-are-ignoring/cN5NPbBR9x1"
+      }
+    },
+    {
+      "name": "Dimon",
+      "s12": -3,
+      "s24": -2,
+      "s36": -1,
+      "conviction": 3.5,
+      "note": "Held: JPM has 'walked away from a lot of data center deals'; on AI data-center debt 'someone's gonna get hurt' but 'it won't be systemic' - action matches the cautious talk",
+      "gap": false,
+      "statement": {
+        "date": "2026-12-11",
+        "summary": "CNBC Fast Money: JPM walked away from improperly done data-center deals; AI debt losses won't be systemic",
+        "url": "https://finance.yahoo.com/technology/ai/articles/someone-gonna-hurt-jamie-dimon-031300668.html"
+      }
+    },
+    {
+      "name": "Marks",
+      "s12": -1,
+      "s24": -1,
+      "s36": 0,
+      "conviction": 3,
+      "note": "Held: AI will change the world but that doesn't mean investors make money; private-credit discipline shows 'when the tide goes out' - consistent with the Nov memo, no new memo",
+      "gap": false,
+      "statement": {
+        "date": "2026-12-08",
+        "summary": "21st Century Business Herald interview: AI winners and profits unknowable; prudent private-credit underwriters revealed when conditions turn",
+        "url": "https://m.sfccn.com/2026/12-8/yMMDE1NjlfMjMzMTUyMg.html"
+      }
+    },
+    {
+      "name": "Dalio",
+      "s12": -2,
+      "s24": -4,
+      "s36": -3,
+      "conviction": 5,
+      "note": "Held: repeats that heavily indebted states like the US will devalue rather than default; nothing new on stocks, the Fed or Bridgewater positions",
+      "gap": false,
+      "statement": {
+        "date": "2026-12-16",
+        "summary": "'Either they'll default or devalue, and probably they will devalue'; 'the currency eventually has to go down'",
+        "url": "https://fortune.com/2026/12/16/ray-dalio-says-heavily-indebted-countries-like-the-u-s-wont-default-instead-theyll-devalue-their-currency-as-inflation-runs-rampant/"
+      }
+    },
+    {
+      "name": "Burry",
+      "s12": -2,
+      "s24": -3,
+      "s36": -2,
+      "conviction": 3.5,
+      "note": "Held, GAP persists: still skeptical of hyperscaler depreciation and AI capex, says a 2027 bear warning 'sounds familiarish' and is in his estimates - while buying beaten-down Hong Kong tech (JD largest HK holding). Self-disclosed book long, US talk bearish. No 13F",
+      "gap": true,
+      "statement": {
+        "date": "2026-12-14",
+        "summary": "Substack: 'Buy when there is blood in the streets... Hong Kong tech'; JD IV15 updated to $26.12",
+        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-2027-bear-market-warning-familiarish-jim-cramer-3-rules-survive-rout/cN56MA3RaRE"
+      }
+    }
+  ],
+  "reading_list": [
+    {
+      "title": "Cross Currents in the U.S. Economy and Outlook for Monetary Policy (Bowman)",
+      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
+      "source": "Federal Reserve Board",
+      "date": "2026-12-16",
+      "primary": true,
+      "why": "HY spreads and Fed block: notes tighter financial conditions and flags data-center financing risk (off-balance-sheet liabilities, concentration) - the AI-funding worry behind the 12-11 sell-off"
+    },
+    {
+      "title": "Undiscovered Country (John C. Williams remarks)",
+      "url": "https://newyorkfed.org/newsevents/speeches/2026/wil261215",
+      "source": "Federal Reserve Bank of New York",
+      "date": "2026-12-15",
+      "primary": true,
+      "why": "Yield curve and Fed block: NY Fed expects 'some further tightening' in 2027 - the path behind the policy-headwind read and a 2s10s still only +0.17"
+    },
+    {
+      "title": "2027 Data Center Outlook",
+      "url": "https://www.apollo.com/content/dam/apolloaem/pdf/daily-spark/2026/dec/16/121626-DataCenters.pdf",
+      "source": "Apollo (Torsten Slok et al.)",
+      "date": "2026-12-16",
+      "primary": true,
+      "why": "HY tripwire: data-center ABS spreads and big-tech CDS widening are the credit leg Slok, Dimon and Marks are watching, even as headline HY OAS eased to 371bps"
+    },
+    {
+      "title": "Jeremy Siegel: Fed Turns Hawkish as Inflation Pressures Ease",
+      "url": "https://advisoranalyst.com/2026/12/14/jeremy-siegel-fed-turns-hawkish-as-inflation-pressures-ease.html/",
+      "source": "WisdomTree via AdvisorAnalyst",
+      "date": "2026-12-14",
+      "primary": true,
+      "why": "Excess CAPE Yield and curve: 10y-fed funds spread under 80bp vs 107bp average, compressing further with more hikes; Siegel calls the market fairly valued"
+    },
+    {
+      "title": "Liz Ann Sonders: Your Portfolio Is One Big Bet On AI (RiskReversal Pod)",
+      "url": "https://podscan.fm/e/ep_3eoyjmk4nmlormbk",
+      "source": "RiskReversal Pod",
+      "date": "2026-12-13",
+      "primary": true,
+      "why": "Price-vs-trend and momentum: record gap between index and average-member drawdowns and 2027 EPS concentrated in NVDA/MU - index-level momentum hides the breadth damage (Sonders)"
+    }
+  ]
 }
