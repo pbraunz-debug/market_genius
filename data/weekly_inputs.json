@@ -47,6 +47,138 @@
     "as_of": "2026-12-09",
     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
   },
-  "sentiment_updates": [],
-  "reading_list": []
+  "sentiment_updates": [
+    {
+      "name": "Burry",
+      "s12": -3,
+      "s24": -3,
+      "s36": -2,
+      "conviction": 4,
+      "gap": true,
+      "note": "Firmer bear: says the AI bubble 'has popped, and this will become apparent in 2027', Oracle 'could fail' if OpenAI collapses, an Anthropic short is 'getting close'; re-entered PLTR short. GAP: still holds NVDA calls alongside bearish SMH, and swapped shorts for puts in Sept - hedged, not all-in short",
+      "statement": {
+        "date": "2026-12-21",
+        "summary": "AI bubble 'has popped', 2027 will reveal it; nearing an Anthropic short; holds bearish SMH plus NVDA calls",
+        "url": "https://stocktwits.com/news-articles/markets/equity/big-short-michael-burry-closer-to-shorting-anthropic-2027-reveal-ai-bubble-already-popped/cNdQRFqRa3X"
+      }
+    },
+    {
+      "name": "Yardeni",
+      "s12": 2,
+      "s24": 3,
+      "s36": 4,
+      "conviction": 3.5,
+      "gap": false,
+      "note": "Held: Santa rally has 'upside momentum', economy 'remarkably resilient'; trimmed his 2026 year-end target to 7,500 from 8,000; Fed inflation problem 'probably means they're going to have to tighten some more'",
+      "statement": {
+        "date": "2026-12-21",
+        "summary": "Santa Claus rally underway with 'upside momentum'; warns Fed and AI risks haven't gone away",
+        "url": "https://stocktwits.com/news-articles/markets/equity/ed-yardeni-says-santa-claus-rally-is-underway-with-upside-momentum-warns-fed-ai-risks-haven-t-gone-away/cNdQfCFRaEe"
+      }
+    },
+    {
+      "name": "Lee",
+      "s12": 5,
+      "s24": 3,
+      "s36": 3,
+      "conviction": 5,
+      "gap": false,
+      "note": "Held: S&P to a record ~8,500 by May 2027 (+15%), 8,900 end-2027; waiting for another buy signal 'a huge mistake'; 'I am buying the AI dip', memory stocks top pick",
+      "statement": {
+        "date": "2026-12-22",
+        "summary": "Sees S&P 500 at record ~8,500 by May 2027; 'I am buying the AI dip'",
+        "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-sp500-surging-record-highs-may-2027-waiting-another-buy-signal-huge-mistake/cNdKEyyRaIS"
+      }
+    },
+    {
+      "name": "Siegel",
+      "s12": 2,
+      "s24": 3,
+      "s36": 3,
+      "conviction": 3.5,
+      "gap": false,
+      "note": "Held: 85% odds of a January hike 'too high', flags Fed over-tightening risk and that a recession would give firms an 'excuse' to cut jobs; keeps a value tilt",
+      "statement": {
+        "date": "2026-12-21",
+        "summary": "'The Grinch has stolen the Santa rally' three years running; Fed could over-tighten",
+        "url": "https://stocktwits.com/news-articles/markets/equity/jeremy-siegel-says-the-grinch-has-stolen-santa-rally-for-3-years-flags-risk-that-fed-could-over-tighten/cNdQJlyRa3x"
+      }
+    },
+    {
+      "name": "Wood",
+      "s12": 4,
+      "s24": 4,
+      "s36": 5,
+      "conviction": 5,
+      "gap": false,
+      "note": "Held: ARK keeps selling names near highs (PLTR, SHOP) and buying beaten-down ones (ACHR third straight day, KLAR) - rotation, not de-risking; no new commentary",
+      "statement": {
+        "date": "2026-12-22",
+        "summary": "ARK buys ACHR (3rd day) and Klarna; sells Palantir and Shopify",
+        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-ark-buys-achr-klarna-sells-palantir-shopify-stock/cNdK4P0RaIj"
+      }
+    },
+    {
+      "name": "Dalio",
+      "s12": -2,
+      "s24": -4,
+      "s36": -3,
+      "conviction": 5,
+      "gap": false,
+      "note": "Held: heavily indebted governments like the US will 'either default or devalue, and probably they will devalue' - inflationary debt-cycle endgame",
+      "statement": {
+        "date": "2026-12-16",
+        "summary": "US won't default but will devalue its currency as inflation runs hot",
+        "url": "https://fortune.com/2026/12/16/ray-dalio-says-heavily-indebted-countries-like-the-u-s-wont-default-instead-theyll-devalue-their-currency-as-inflation-runs-rampant/"
+      }
+    },
+    {
+      "name": "El-Erian",
+      "s12": -1,
+      "s24": -1,
+      "s36": 1,
+      "conviction": 4,
+      "gap": false,
+      "note": "Held: warns dip buyers into 2027 - 'we don't have a put to the Fed, nor... a put to the president'; dip-buying may work a while longer but the backstop is gone",
+      "statement": {
+        "date": "2026-12-23",
+        "summary": "No Fed put and no Trump put - dip buyers have lost their backstop heading into 2027",
+        "url": "https://stocktwits.com/news-articles/markets/equity/mohamed-el-erian-dip-buyers-2027-investors-cant-count-on-trump-or-fed/cNdKLgARaeP"
+      }
+    }
+  ],
+  "reading_list": [
+    {
+      "title": "Key Topics for Investors in 2027 (Daily Spark)",
+      "url": "https://www.apollo.com/wealth/insights-news/insights/daily-spark/key-topics-for-investors-in-2027",
+      "source": "Apollo / Torsten Slok",
+      "date": "2026-12-15",
+      "primary": true,
+      "why": "Slok frames 2027 around AI productivity payoff vs a higher-for-longer Fed - the two forces behind his bear-market-in-a-bull-economy call and the HY spread tripwire"
+    },
+    {
+      "title": "12-Month Rolling Deficit is $2.1 Trillion in November 2026",
+      "url": "https://www.crfb.org/blogs/12-month-rolling-deficit-21-trillion-november-2026",
+      "source": "CRFB",
+      "date": "2026-12-08",
+      "primary": true,
+      "why": "Rolling deficit ~6.5% of GDP vs the 6.1% FY2026 figure scored - at 6.5% the fiscal tile would edge further into the 4.5-5.0 zone"
+    },
+    {
+      "title": "Federal Fiscal Policy (CBO presentation, CSG National Conference)",
+      "url": "https://www.cbo.gov/system/files/2026-12/62916-federal-fiscal-policy.pdf",
+      "source": "Congressional Budget Office",
+      "date": "2026-12-05",
+      "primary": true,
+      "why": "CBO baseline: deficits 5.8% of GDP in 2026 rising to 6.7% by 2036, debt held by public 101% -> 120% - the structural backdrop to the fiscal indicator and Dalio's devaluation thesis"
+    },
+    {
+      "title": "Buffett Indicator Today (market-close estimate)",
+      "url": "https://www.thetrading.tools/buffett-indicator",
+      "source": "thetrading.tools",
+      "date": "2026-12-24",
+      "primary": true,
+      "why": "231% ex-fund shares (279% incl. ETFs) - the Buffett tile sits pinned at 5.0 whichever basis you use"
+    }
+  ]
 }
