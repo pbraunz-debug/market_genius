@@ -1,43 +1,43 @@
 {
-  "research_date": "2026-12-21",
+  "research_date": "2026-12-28",
   "spx_current": {
-    "level": 7301.33,
-    "date": "2026-12-18",
-    "source": "S&P 500 close 2026-12-18, +1.5% (+104.73) on the day, +3.3% (+235.16) on the week, third straight rebound session (AP table via La Nacion)",
-    "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+    "level": 7430.93,
+    "date": "2026-12-24",
+    "source": "S&P 500 close 2026-12-24 (Christmas Eve half-day; markets shut 12-25), +0.7% (+52.49) on the day, +1.8% (+129.60) on the week (AP table via La Nacion)",
+    "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-thursday-12242026-nid24122026/"
   },
   "cape_web": {
     "value": 38.3,
-    "source": "thetrading.tools Shiller CAPE 38.3x, December 2026 monthly (provisional, obs 2026-12-01, page refreshed 2026-12-18; same source as last report). Monthly series - does not yet reflect the +3.3% week",
+    "source": "thetrading.tools Shiller CAPE 38.3x, December 2026 monthly (provisional, obs 2026-12-01, page refreshed 2026-12-24; same source as last report). Monthly series - does not reflect December's rally",
     "url": "https://www.thetrading.tools/shiller-cape",
     "as_of": "2026-12-01"
   },
   "buffett_indicator": {
-    "value": 228,
-    "source": "thetrading.tools market-close estimate 228% at 2026-12-18, ex-fund-shares basis (Q3-2026 quarter-end 237%). Same source family as last report (220). Alternative: incl. ETF/closed-end fund shares 286% at Q3",
+    "value": 231,
+    "source": "thetrading.tools market-close estimate 231% at 2026-12-24, ex-fund-shares basis (Q3-2026 quarter-end 237%). Same source family as last report (228). Alternative: incl. ETF/closed-end fund shares 279% at close",
     "url": "https://www.thetrading.tools/buffett-indicator",
-    "as_of": "2026-12-18"
+    "as_of": "2026-12-24"
   },
   "fiscal": {
     "deficit_pct_gdp": 6.1,
     "debt_to_gdp": 122.6,
-    "source": "Treasury final FY2026 deficit ~6.1% of GDP - kept as the scored figure for continuity with last report. Alternative: CRFB 12-month rolling deficit $2.1tn = ~6.5% of GDP through November 2026 (FY2027 first two months $587bn). Gross debt/GDP 122.6% is the stale Q1-2026 GFDEGDQ188S print",
+    "source": "Treasury final FY2026 deficit ~6.1% of GDP - kept as the scored figure for continuity (no new monthly Treasury statement since last report). Alternative: CRFB 12-month rolling deficit $2.1tn = ~6.5% of GDP through November 2026. Gross debt/GDP 122.6% is the stale Q1-2026 GFDEGDQ188S print",
     "url": "https://www.crfb.org/blogs/12-month-rolling-deficit-21-trillion-november-2026",
     "as_of": "2026-12-08"
   },
   "cpi_fallback": {
     "annual_rate_pct": 3.7,
-    "source": "BLS November 2026 CPI (released 2026-12-10): -0.1% m/m, 3.7% y/y, unchanged from September",
+    "source": "BLS November 2026 CPI (released 2026-12-10): 3.7% y/y; still the latest print (December CPI due mid-January)",
     "url": "https://www.bls.gov/news.release/archives/cpi_12102026.pdf",
     "as_of": "2026-12-10"
   },
   "fred_fallback": {
-    "DGS10": 4.98,
-    "T10Y2Y": 0.17,
-    "BAMLH0A0HYM2": 371,
-    "source": "FRED_API_KEY absent this run. DGS10 4.98% and 2y 4.81% at the 2026-12-18 close (Advisor Perspectives Treasury snapshot) -> T10Y2Y +0.17 vs +0.14. HY OAS 3.71% = 371bps at 2026-12-17 (MarketXLS mirror of FRED BAMLH0A0HYM2; 12-18 print not yet available) - 5bp TIGHTER than 376 in the last report, after peaking at 391 on 12-15",
-    "url": "https://www.advisorperspectives.com/dshort/updates/2026/12/18/treasury-yields-snapshot-december-18-2026",
-    "as_of": "2026-12-18"
+    "DGS10": 5.04,
+    "T10Y2Y": 0.19,
+    "BAMLH0A0HYM2": 355,
+    "source": "FRED_API_KEY absent this run. DGS10 5.04% (+2bp) and 2y 4.85% at the 2026-12-24 close (Andra Markets close note; ValuePlays weekly brief agrees) -> T10Y2Y +0.19 vs +0.17. HY OAS 355bps at 2026-12-23 (ValuePlays weekly brief citing ICE BofA; 12-24 print not available) - 16bp TIGHTER than 371 in the last report",
+    "url": "https://www.valueplays.net/2026/12/26/weekly-market-brief-dec-25-2026/",
+    "as_of": "2026-12-24"
   },
   "curve_post_inversion": true,
   "_curve_note": "2s10s un-inverted 2024-09-05, inside the trailing 36 months until Sept 2027, so the FRAMEWORK 1.7 post-inversion asterisk applies.",
@@ -47,202 +47,6 @@
     "as_of": "2026-12-09",
     "url": "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
   },
-  "sentiment_updates": [
-    {
-      "name": "Yardeni",
-      "s12": 2,
-      "s24": 3,
-      "s36": 4,
-      "conviction": 3.5,
-      "note": "Held: 12-14 note - AI buildout may slow but won't stop, 70% odds of no recession through 2030, one more hike in Jan then pause at 4.25-4.50% (50-75bp more would be too restrictive); 12-16 sees an early Santa rally",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-16",
-        "summary": "'Santa may have made an early appearance'; earnings helped restore confidence in the AI trade; contrarian sentiment 'pretty bullish'",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-good-signs-sp500-signal-ed-yardeni-early-santa-rally/cNdcIwJRacp"
-      }
-    },
-    {
-      "name": "Wood",
-      "s12": 4,
-      "s24": 4,
-      "s36": 5,
-      "conviction": 5,
-      "note": "Held: ARK keeps rotating out of mega-cap AI (NVDA trimmed again, PLTR/AMZN/META/SHOP sold) into biotech (ABSI ~$58M 12-15/16, CRSP), nuclear (XE) and defense (KTOS, AVAV) - rotation, not de-risking; no new commentary",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-16",
-        "summary": "ARK buys ABSI for a second day; sells NVDA, PLTR, AMZN, META, SHOP, CDNA",
-        "url": "https://stocktwits.com/news-articles/markets/equity/cathie-wood-s-ark-invest-loads-up-on-absi-stock-for-a-second-day-offloads-nvda-amzn-meta-pltr-shop/cNdcRjmRacO"
-      }
-    },
-    {
-      "name": "Lee",
-      "s12": 5,
-      "s24": 3,
-      "s36": 3,
-      "conviction": 5,
-      "note": "Held: 12-15 blamed the drawdown on a 'buyers strike' and kept buying the AI dip; 12-17 says the strike is 'largely over', overweight tech, 'tech leads in 2027', Fed hawkishness 'needless'",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-17",
-        "summary": "'The buyer strike is largely over'; overweight tech, buying the AI dip",
-        "url": "https://stocktwits.com/news-articles/markets/equity/tom-lee-buyer-strike-largely-over-chip-stocks-rally-warns-playing-defense/cNddI8bRaPc"
-      }
-    },
-    {
-      "name": "Siegel",
-      "s12": 2,
-      "s24": 3,
-      "s36": 3,
-      "conviction": 3.5,
-      "note": "Held: dots more hawkish than he wanted, wants one-and-done or at most one more; 'a slowdown, not a recession'; market 'not undervalued' but not overvalued; 10y-FF spread under 80bp vs 107bp average",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-14",
-        "summary": "WisdomTree weekly: Fed turned hawkish as inflation eases; slowdown not recession; market fairly valued",
-        "url": "https://advisoranalyst.com/2026/12/14/jeremy-siegel-fed-turns-hawkish-as-inflation-pressures-ease.html/"
-      }
-    },
-    {
-      "name": "Sonders",
-      "s12": 1,
-      "s24": 1,
-      "s36": 0,
-      "conviction": 3,
-      "note": "Held: average S&P member drew down ~29% vs ~9-12% for the index; forward P/E compressed to ~17; 2027 EPS growth ~80% tech, ~60% of that NVDA+MU; hyperscaler capex growth 'already rolling over'; no 'Warsh put'",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-13",
-        "summary": "RiskReversal podcast: portfolios are 'one big bet on AI'; record index-vs-member drawdown gap; expects late-2027 estimate cuts",
-        "url": "https://podscan.fm/e/ep_3eoyjmk4nmlormbk"
-      }
-    },
-    {
-      "name": "Slok",
-      "s12": -1,
-      "s24": -1,
-      "s36": 0,
-      "conviction": 3.5,
-      "note": "Held: Apollo 2027 Data Center Outlook (12-16) details the AI-capex-slowdown/credit-widening call (>$420bn hyperscaler bonds since 2025, ~$3.9trn off-balance-sheet commitments); 12-20 says the Fed should not hike again",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-16",
-        "summary": "2027 Data Center Outlook: hyperscaler capex growth slowing; data-center ABS spreads and big-tech CDS widening",
-        "url": "https://www.apollo.com/content/dam/apolloaem/pdf/daily-spark/2026/dec/16/121626-DataCenters.pdf"
-      }
-    },
-    {
-      "name": "El-Erian",
-      "s12": -1,
-      "s24": -1,
-      "s36": 1,
-      "conviction": 4,
-      "note": "Held: names a 'tech accident' (cyber, rogue AI agents, financing stop) as the unpriced 2027 fat tail; low end of HY 'complete carnage'; Dec hike showed Warsh's resolve",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-10",
-        "summary": "CNBC: the 'fat tail for next year is a tech accident' and markets are not pricing it",
-        "url": "https://stocktwits.com/news-articles/markets/equity/mohamed-el-erian-warns-of-tech-accident-in-2027-calls-cyber-risk-rogue-ai-agents-a-fat-tail-markets-are-ignoring/cN5NPbBR9x1"
-      }
-    },
-    {
-      "name": "Dimon",
-      "s12": -3,
-      "s24": -2,
-      "s36": -1,
-      "conviction": 3.5,
-      "note": "Held: JPM has 'walked away from a lot of data center deals'; on AI data-center debt 'someone's gonna get hurt' but 'it won't be systemic' - action matches the cautious talk",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-11",
-        "summary": "CNBC Fast Money: JPM walked away from improperly done data-center deals; AI debt losses won't be systemic",
-        "url": "https://finance.yahoo.com/technology/ai/articles/someone-gonna-hurt-jamie-dimon-031300668.html"
-      }
-    },
-    {
-      "name": "Marks",
-      "s12": -1,
-      "s24": -1,
-      "s36": 0,
-      "conviction": 3,
-      "note": "Held: AI will change the world but that doesn't mean investors make money; private-credit discipline shows 'when the tide goes out' - consistent with the Nov memo, no new memo",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-08",
-        "summary": "21st Century Business Herald interview: AI winners and profits unknowable; prudent private-credit underwriters revealed when conditions turn",
-        "url": "https://m.sfccn.com/2026/12-8/yMMDE1NjlfMjMzMTUyMg.html"
-      }
-    },
-    {
-      "name": "Dalio",
-      "s12": -2,
-      "s24": -4,
-      "s36": -3,
-      "conviction": 5,
-      "note": "Held: repeats that heavily indebted states like the US will devalue rather than default; nothing new on stocks, the Fed or Bridgewater positions",
-      "gap": false,
-      "statement": {
-        "date": "2026-12-16",
-        "summary": "'Either they'll default or devalue, and probably they will devalue'; 'the currency eventually has to go down'",
-        "url": "https://fortune.com/2026/12/16/ray-dalio-says-heavily-indebted-countries-like-the-u-s-wont-default-instead-theyll-devalue-their-currency-as-inflation-runs-rampant/"
-      }
-    },
-    {
-      "name": "Burry",
-      "s12": -2,
-      "s24": -3,
-      "s36": -2,
-      "conviction": 3.5,
-      "note": "Held, GAP persists: still skeptical of hyperscaler depreciation and AI capex, says a 2027 bear warning 'sounds familiarish' and is in his estimates - while buying beaten-down Hong Kong tech (JD largest HK holding). Self-disclosed book long, US talk bearish. No 13F",
-      "gap": true,
-      "statement": {
-        "date": "2026-12-14",
-        "summary": "Substack: 'Buy when there is blood in the streets... Hong Kong tech'; JD IV15 updated to $26.12",
-        "url": "https://stocktwits.com/news-articles/markets/equity/michael-burry-2027-bear-market-warning-familiarish-jim-cramer-3-rules-survive-rout/cN56MA3RaRE"
-      }
-    }
-  ],
-  "reading_list": [
-    {
-      "title": "Cross Currents in the U.S. Economy and Outlook for Monetary Policy (Bowman)",
-      "url": "https://www.federalreserve.gov/newsevents/speech/bowman20261216a.htm",
-      "source": "Federal Reserve Board",
-      "date": "2026-12-16",
-      "primary": true,
-      "why": "HY spreads and Fed block: notes tighter financial conditions and flags data-center financing risk (off-balance-sheet liabilities, concentration) - the AI-funding worry behind the 12-11 sell-off"
-    },
-    {
-      "title": "Undiscovered Country (John C. Williams remarks)",
-      "url": "https://newyorkfed.org/newsevents/speeches/2026/wil261215",
-      "source": "Federal Reserve Bank of New York",
-      "date": "2026-12-15",
-      "primary": true,
-      "why": "Yield curve and Fed block: NY Fed expects 'some further tightening' in 2027 - the path behind the policy-headwind read and a 2s10s still only +0.17"
-    },
-    {
-      "title": "2027 Data Center Outlook",
-      "url": "https://www.apollo.com/content/dam/apolloaem/pdf/daily-spark/2026/dec/16/121626-DataCenters.pdf",
-      "source": "Apollo (Torsten Slok et al.)",
-      "date": "2026-12-16",
-      "primary": true,
-      "why": "HY tripwire: data-center ABS spreads and big-tech CDS widening are the credit leg Slok, Dimon and Marks are watching, even as headline HY OAS eased to 371bps"
-    },
-    {
-      "title": "Jeremy Siegel: Fed Turns Hawkish as Inflation Pressures Ease",
-      "url": "https://advisoranalyst.com/2026/12/14/jeremy-siegel-fed-turns-hawkish-as-inflation-pressures-ease.html/",
-      "source": "WisdomTree via AdvisorAnalyst",
-      "date": "2026-12-14",
-      "primary": true,
-      "why": "Excess CAPE Yield and curve: 10y-fed funds spread under 80bp vs 107bp average, compressing further with more hikes; Siegel calls the market fairly valued"
-    },
-    {
-      "title": "Liz Ann Sonders: Your Portfolio Is One Big Bet On AI (RiskReversal Pod)",
-      "url": "https://podscan.fm/e/ep_3eoyjmk4nmlormbk",
-      "source": "RiskReversal Pod",
-      "date": "2026-12-13",
-      "primary": true,
-      "why": "Price-vs-trend and momentum: record gap between index and average-member drawdowns and 2027 EPS concentrated in NVDA/MU - index-level momentum hides the breadth damage (Sonders)"
-    }
-  ]
+  "sentiment_updates": [],
+  "reading_list": []
 }
